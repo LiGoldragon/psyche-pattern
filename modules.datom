@@ -32,6 +32,7 @@
   { { Vision committing Single.0 } «vision/committing/0.md» }
   { { Vision complex Single.1 } «vision/complex/1.md» }
   { { Vision criomos Single.0 } «vision/criomos/0.md» }
+  { { Vision criomos-nexus-development Single.0 } «vision/criomos-nexus-development/0.md» }
   { { Vision crystallization Single.0 } «vision/crystallization/0.md» }
   { { Vision datom Single.0 } «vision/datom/0.md» }
   { { Vision datom-codec Single.0 } «vision/datom-codec/0.md» }
@@ -103,6 +104,7 @@
   { { Vision testing Single.0 } «vision/testing/0.md» }
   { { Vision thread-management Single.0 } «vision/thread-management/0.md» }
   { { Vision unison Single.0 } «vision/unison/0.md» }
+  { { Vision user-capabilities Single.0 } «vision/user-capabilities/0.md» }
   { { Vision versioning Single.0 } «vision/versioning/0.md» }
   { { Vision visualization Single.0 } «vision/visualization/0.md» }
   { { Vision weaving Single.0 } «vision/weaving/0.md» }
