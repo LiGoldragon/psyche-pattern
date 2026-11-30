@@ -12,6 +12,7 @@
   { { Intent implementer-flow Single.0 } «intent/implementer-flow/0.md» }
   { { Intent living Single.0 } «intent/living/0.md» }
   { { Intent psyche Single.0 } «intent/psyche/0.md» }
+  { { Intent psyche-purification Single.0 } «intent/psyche-purification/0.md» }
   { { Intent relaying-the-living Single.0 } «intent/relaying-the-living/0.md» }
   { { Intent whole Single.0 } «intent/whole/0.md» }
   { { Intent work Single.0 } «intent/work/0.md» }
@@ -120,7 +121,6 @@
   { { Knowledge landing Single.0 } «knowledge/landing/0.md» }
   { { Intent psyche-quoting Single.0 } «intent/psyche-quoting/0.md» }
   { { Intent crystallization Single.0 } «intent/crystallization/0.md» }
-  { { Intent purified-psyche Single.0 } «intent/purified-psyche/0.md» }
   { { Vision ethos-syntax Single.0 } «vision/ethos-syntax/0.md» }
   { { Vision datom-syntax Single.0 } «vision/datom-syntax/0.md» }
   { { Vision organism Single.0 } «vision/organism/0.md» }
