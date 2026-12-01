@@ -51,6 +51,7 @@
   { { Vision field-aspect Single.0 } «vision/field-aspect/0.md» }
   { { Vision field-handover Single.0 } «vision/field-handover/0.md» }
   { { Vision field-nexus Single.0 } «vision/field-nexus/0.md» }
+  { { Vision flow-mcp Single.0 } «vision/flow-mcp/0.md» }
   { { Vision flow-nexus Single.0 } «vision/flow-nexus/0.md» }
   { { Vision flow-nexus-messaging Single.0 } «vision/flow-nexus-messaging/0.md» }
   { { Vision git-server Single.0 } «vision/git-server/0.md» }
