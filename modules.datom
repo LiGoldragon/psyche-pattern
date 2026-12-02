@@ -45,7 +45,13 @@
   { { Vision energy-management Single.0 } «vision/energy-management/0.md» }
   { { Vision energy-nexus Single.1 } «vision/energy-nexus/1.md» }
   { { Vision ethos Single.0 } «vision/ethos/0.md» }
+  { { Vision ethos-imports Single.0 } «vision/ethos-imports/0.md» }
+  { { Vision ethos-layout Single.0 } «vision/ethos-layout/0.md» }
   { { Vision ethos-nexus Single.0 } «vision/ethos-nexus/0.md» }
+  { { Vision ethos-roots Single.0 } «vision/ethos-roots/0.md» }
+  { { Vision ethos-scope Single.0 } «vision/ethos-scope/0.md» }
+  { { Vision ethos-traits Single.0 } «vision/ethos-traits/0.md» }
+  { { Vision ethos-types Single.0 } «vision/ethos-types/0.md» }
   { { Vision faculty-design Single.0 } «vision/faculty-design/0.md» }
   { { Vision far-flow-nexus Single.0 } «vision/far-flow-nexus/0.md» }
   { { Vision far-sema Single.0 } «vision/far-sema/0.md» }
@@ -83,6 +89,7 @@
   { { Vision nexus Single.0 } «vision/nexus/0.md» }
   { { Vision nexus Single.1 } «vision/nexus/1.md» }
   { { Vision nix-builds Single.0 } «vision/nix-builds/0.md» }
+  { { Vision open-enum Single.0 } «vision/open-enum/0.md» }
   { { Vision orchestrate Single.0 } «vision/orchestrate/0.md» }
   { { Vision page-builder Single.0 } «vision/page-builder/0.md» }
   { { Vision persona Single.0 } «vision/persona/0.md» }
