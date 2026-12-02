@@ -12,6 +12,7 @@
   { { Intent direction Single.0 } «intent/direction/0.md» }
   { { Intent implementer-flow Single.0 } «intent/implementer-flow/0.md» }
   { { Intent living Single.0 } «intent/living/0.md» }
+  { { Intent module-versioning Single.0 } «intent/module-versioning/0.md» }
   { { Intent psyche Single.0 } «intent/psyche/0.md» }
   { { Intent psyche-purification Single.0 } «intent/psyche-purification/0.md» }
   { { Intent relaying-the-living Single.0 } «intent/relaying-the-living/0.md» }
@@ -78,6 +79,7 @@
   { { Vision mind-nexus Single.0 } «vision/mind-nexus/0.md» }
   { { Vision model-modules Single.0 } «vision/model-modules/0.md» }
   { { Vision model-roles Single.0 } «vision/model-roles/0.md» }
+  { { Vision module-version Single.0 } «vision/module-version/0.md» }
   { { Vision nexus Single.0 } «vision/nexus/0.md» }
   { { Vision nexus Single.1 } «vision/nexus/1.md» }
   { { Vision nix-builds Single.0 } «vision/nix-builds/0.md» }
