@@ -10,6 +10,7 @@
   { { Intent design-faculty Single.0 } «intent/design-faculty/0.md» }
   { { Intent design-faculty-communication Single.0 } «intent/design-faculty-communication/0.md» }
   { { Intent direction Single.0 } «intent/direction/0.md» }
+  { { Intent gathering-conduct Single.0 } «intent/gathering-conduct/0.md» }
   { { Intent implementer-flow Single.0 } «intent/implementer-flow/0.md» }
   { { Intent living Single.0 } «intent/living/0.md» }
   { { Intent module-versioning Single.0 } «intent/module-versioning/0.md» }
@@ -65,6 +66,7 @@
   { { Vision flow-nexus-messaging Single.0 } «vision/flow-nexus-messaging/0.md» }
   { { Vision flow-nexus-upgrade Single.0 } «vision/flow-nexus-upgrade/0.md» }
   { { Vision flow-socket-link Single.0 } «vision/flow-socket-link/0.md» }
+  { { Vision gathering-faculty Single.0 } «vision/gathering-faculty/0.md» }
   { { Vision git-server Single.0 } «vision/git-server/0.md» }
   { { Vision jupiter Single.0 } «vision/jupiter/0.md» }
   { { Vision harness-nexus Single.0 } «vision/harness-nexus/0.md» }
