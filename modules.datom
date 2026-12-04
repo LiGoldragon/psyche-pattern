@@ -39,6 +39,7 @@
   { { Vision code Single.0 } «vision/code/0.md» }
   { { Vision codex-harness-nexus Single.0 } «vision/codex-harness-nexus/0.md» }
   { { Vision collaboration Single.0 } «vision/collaboration/0.md» }
+  { { Vision claude-tool-groups Single.0 } «vision/claude-tool-groups/0.md» }
   { { Vision committer-use Single.0 } «vision/committer-use/0.md» }
   { { Vision committing Single.0 } «vision/committing/0.md» }
   { { Vision complex Single.1 } «vision/complex/1.md» }
@@ -131,6 +132,7 @@
   { { Vision system-one Single.0 } «vision/system-one/0.md» }
   { { Vision testing Single.0 } «vision/testing/0.md» }
   { { Vision thread-management Single.0 } «vision/thread-management/0.md» }
+  { { Vision tool-groups Single.0 } «vision/tool-groups/0.md» }
   { { Vision unison Single.0 } «vision/unison/0.md» }
   { { Vision user-capabilities Single.0 } «vision/user-capabilities/0.md» }
   { { Vision versioning Single.0 } «vision/versioning/0.md» }
