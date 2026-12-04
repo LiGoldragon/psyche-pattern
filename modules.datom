@@ -40,6 +40,7 @@
   { { Vision codex-harness-nexus Single.0 } «vision/codex-harness-nexus/0.md» }
   { { Vision collaboration Single.0 } «vision/collaboration/0.md» }
   { { Vision claude-tool-groups Single.0 } «vision/claude-tool-groups/0.md» }
+  { { Vision codex-tool-groups Single.0 } «vision/codex-tool-groups/0.md» }
   { { Vision committer-use Single.0 } «vision/committer-use/0.md» }
   { { Vision committing Single.0 } «vision/committing/0.md» }
   { { Vision complex Single.1 } «vision/complex/1.md» }
