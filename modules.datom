@@ -2,6 +2,7 @@
   { { Intent belief-modules Single.0 } «intent/belief-modules/0.md» }
   { { Intent code-design Single.0 } «intent/code-design/0.md» }
   { { Intent coding-fibers Single.0 } «intent/coding-fibers/0.md» }
+  { { Intent committer-conduct Single.0 } «intent/committer-conduct/0.md» }
   { { Intent configuration Single.0 } «intent/configuration/0.md» }
   { { Intent coordination Single.0 } «intent/coordination/0.md» }
   { { Intent cosmology Single.0 } «intent/cosmology/0.md» }
