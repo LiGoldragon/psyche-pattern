@@ -105,6 +105,7 @@
   { { Vision nexus Single.1 } «vision/nexus/1.md» }
   { { Vision nexus-coding Single.0 } «vision/nexus-coding/0.md» }
   { { Vision organic-runtime Single.0 } «vision/organic-runtime/0.md» }
+  { { Vision organic-runtime-introspective-build Single.0 } «vision/organic-runtime-introspective-build/0.md» }
   { { Vision nix-builds Single.0 } «vision/nix-builds/0.md» }
   { { Vision open-enum Single.0 } «vision/open-enum/0.md» }
   { { Vision orchestrate Single.0 } «vision/orchestrate/0.md» }
