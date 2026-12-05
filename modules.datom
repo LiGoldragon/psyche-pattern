@@ -157,5 +157,6 @@
   { { Vision ethos-syntax Single.0 } «vision/ethos-syntax/0.md» }
   { { Vision ethos-in-ethos Single.0 } «vision/ethos-in-ethos/0.md» }
   { { Vision datom-syntax Single.0 } «vision/datom-syntax/0.md» }
+  { { Vision datom-syntax Single.1 } «vision/datom-syntax/1.md» }
   { { Vision organism Single.0 } «vision/organism/0.md» }
 ]
