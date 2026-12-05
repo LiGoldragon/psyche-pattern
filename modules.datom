@@ -137,6 +137,7 @@
   { { Vision system-one Single.0 } «vision/system-one/0.md» }
   { { Vision testing Single.0 } «vision/testing/0.md» }
   { { Vision thread-management Single.0 } «vision/thread-management/0.md» }
+  { { Vision thread-management-rationale Single.0 } «vision/thread-management-rationale/0.md» }
   { { Vision tool-groups Single.0 } «vision/tool-groups/0.md» }
   { { Vision unison Single.0 } «vision/unison/0.md» }
   { { Vision user-capabilities Single.0 } «vision/user-capabilities/0.md» }
