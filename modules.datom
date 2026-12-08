@@ -144,6 +144,7 @@
   { { Vision symbols Single.0 } «vision/symbols/0.md» }
   { { Vision venus Single.0 } «vision/venus/0.md» }
   { { Vision sun Single.0 } «vision/sun/0.md» }
+  { { Vision system-design-use Single.0 } «vision/system-design-use/0.md» }
   { { Vision system-one Single.0 } «vision/system-one/0.md» }
   { { Vision testing Single.0 } «vision/testing/0.md» }
   { { Vision thread-management Single.0 } «vision/thread-management/0.md» }
