@@ -18,7 +18,6 @@
   { { Intent living Single.0 } «intent/living/0.md» }
   { { Intent module-versioning Single.0 } «intent/module-versioning/0.md» }
   { { Intent narration Single.0 } «intent/narration/0.md» }
-  { { Intent proposal-keeping-conduct Single.0 } «intent/proposal-keeping-conduct/0.md» }
   { { Intent psyche Single.0 } «intent/psyche/0.md» }
   { { Intent psyche-purification Single.0 } «intent/psyche-purification/0.md» }
   { { Intent purified-faculty Single.0 } «intent/purified-faculty/0.md» }
@@ -119,8 +118,6 @@
   { { Vision page-builder Single.0 } «vision/page-builder/0.md» }
   { { Vision persona Single.0 } «vision/persona/0.md» }
   { { Vision presentation Single.0 } «vision/presentation/0.md» }
-  { { Vision proposal Single.0 } «vision/proposal/0.md» }
-  { { Vision proposal Single.1 } «vision/proposal/1.md» }
   { { Vision protos Single.0 } «vision/protos/0.md» }
   { { Vision protos-languages Single.0 } «vision/protos-languages/0.md» }
   { { Vision protos-nexus Single.0 } «vision/protos-nexus/0.md» }
@@ -162,7 +159,7 @@
   { { Knowledge flow-messaging Single.0 } «knowledge/flow-messaging/0.md» }
   { { Knowledge flow-message-replies Single.0 } «knowledge/flow-message-replies/0.md» }
   { { Intent conceptualization Single.0 } «intent/conceptualization/0.md» }
-  { { Intent proposal-summary Single.0 } «intent/proposal-summary/0.md» }
+  { { Intent representation Single.0 } «intent/representation/0.md» }
   { { Intent notion-and-concept Single.0 } «intent/notion-and-concept/0.md» }
   { { Vision ethos-syntax Single.0 } «vision/ethos-syntax/0.md» }
   { { Vision ethos-in-ethos Single.0 } «vision/ethos-in-ethos/0.md» }
