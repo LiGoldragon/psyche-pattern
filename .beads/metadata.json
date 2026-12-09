@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "psyche",
+  "project_id": "bd9eaaba-c528-4e85-b416-9716fcea0e5b"
+}
