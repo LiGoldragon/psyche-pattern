@@ -168,4 +168,8 @@
   { { Vision datom-syntax Single.0 } «vision/datom-syntax/0.md» }
   { { Vision datom-syntax Single.1 } «vision/datom-syntax/1.md» }
   { { Vision organism Single.0 } «vision/organism/0.md» }
+  { { Vision claude-thread Single.0 } «vision/claude-thread/0.md» }
+  { { Vision communication-nexus Single.0 } «vision/communication-nexus/0.md» }
+  { { Vision criome Single.0 } «vision/criome/0.md» }
+  { { Vision knowledge-patterns Single.0 } «vision/knowledge-patterns/0.md» }
 ]
