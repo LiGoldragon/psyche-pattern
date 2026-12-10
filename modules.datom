@@ -11,6 +11,7 @@
   { { Intent design-faculty-communication Single.0 } «intent/design-faculty-communication/0.md» }
   { { Intent design-use Single.0 } «intent/design-use/0.md» }
   { { Intent direction-conduct Single.0 } «intent/direction-conduct/0.md» }
+  { { Intent distillation Single.0 } «intent/distillation/0.md» }
   { { Intent gathering-conduct Single.0 } «intent/gathering-conduct/0.md» }
   { { Intent heartbeat-conduct Single.0 } «intent/heartbeat-conduct/0.md» }
   { { Intent implementer-flow Single.0 } «intent/implementer-flow/0.md» }
