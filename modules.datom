@@ -170,4 +170,6 @@
   { { Vision claude-thread Single.0 } «vision/claude-thread/0.md» }
   { { Vision criome Single.0 } «vision/criome/0.md» }
   { { Vision knowledge-patterns Single.0 } «vision/knowledge-patterns/0.md» }
+  { { Vision single-minded-thread Single.0 } «vision/single-minded-thread/0.md» }
+  { { Rationale single-minded-thread Single.0 } «rationale/single-minded-thread/0.md» }
 ]
