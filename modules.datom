@@ -8,7 +8,6 @@
   { { Intent cosmology Number.{ 1 0 0 } } «intent:cosmology:1.0.0.md» }
   { { Intent design-faculty Number.{ 0 0 0 } } «intent:design-faculty:0.0.0.md» }
   { { Intent design-faculty Number.{ 2 0 0 } } «intent:design-faculty:2.0.0.md» }
-  { { Intent design-conduct Number.{ 1 0 0 } } «intent:design-conduct:1.0.0.md» }
   { { Intent design-faculty-communication Number.{ 0 0 0 } } «intent:design-faculty-communication:0.0.0.md» }
   { { Intent design-filing Number.{ 0 0 0 } } «intent:design-filing:0.0.0.md» }
   { { Intent design-use Number.{ 0 0 0 } } «intent:design-use:0.0.0.md» }
