@@ -1,7 +1,7 @@
 ---
-module: intent:design:2.3.0
+module: intent:design:2.3.1
 role: Design
-dependencies: [vision:assistance-use:0]
+dependencies: [intent:assistance-use:0]
 ---
 
 ## Design

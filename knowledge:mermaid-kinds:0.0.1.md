@@ -14,7 +14,7 @@ Suggested elsewhere, so not shown here:
 | `gitGraph` | a line that branches from a point | vision:rewind:0 |
 | `xychart-beta` | measurements | strategy:rewind:0 |
 | `stateDiagram-v2` | the states of a thing, and what moves it | intent:psyche-purification:0 |
-| `sequenceDiagram` | who sends what to whom, in order | vision:assistance-use:0 |
+| `sequenceDiagram` | who sends what to whom, in order | intent:assistance-use:0 |
 | `erDiagram` | how many of one belong to another | vision:faculty-design:0 |
 
 ## timeline

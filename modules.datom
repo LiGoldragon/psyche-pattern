@@ -9,9 +9,13 @@
   { { Intent design Number.{ 0 0 0 } } «intent:design:0.0.0.md» }
   { { Intent design Number.{ 2 0 0 } } «intent:design:2.0.0.md» }
   { { Intent design Number.{ 2 2 0 } } «intent:design:2.2.0.md» }
-  { { Intent design Number.{ 2 3 0 } } «intent:design:2.3.0.md» }
+  { { Intent design Number.{ 2 3 1 } } «intent:design:2.3.1.md» }
   { { Intent design-faculty-communication Number.{ 0 0 1 } } «intent:design-faculty-communication:0.0.1.md» }
   { { Intent design-use Number.{ 0 0 1 } } «intent:design-use:0.0.1.md» }
+  { { Intent assistance-use Number.{ 0 1 0 } } «intent:assistance-use:0.1.0.md» }
+  { { Intent committer-use Number.{ 0 1 0 } } «intent:committer-use:0.1.0.md» }
+  { { Intent gathering-use Number.{ 0 1 0 } } «intent:gathering-use:0.1.0.md» }
+  { { Intent system-design-use Number.{ 0 1 0 } } «intent:system-design-use:0.1.0.md» }
   { { Intent distillation Number.{ 0 0 0 } } «intent:distillation:0.0.0.md» }
   { { Intent direction Number.{ 1 0 1 } } «intent:direction:1.0.1.md» }
   { { Intent direction-system Number.{ 0 1 0 } } «intent:direction-system:0.1.0.md» }
@@ -34,8 +38,6 @@
   { { Vision account Number.{ 0 0 1 } } «vision:account:0.0.1.md» }
   { { Vision anatomy Number.{ 0 0 1 } } «vision:anatomy:0.0.1.md» }
   { { Vision aspects Number.{ 0 0 1 } } «vision:aspects:0.0.1.md» }
-  { { Vision assistance-use Number.{ 0 0 1 } } «vision:assistance-use:0.0.1.md» }
-  { { Vision assistance-use Number.{ 0 1 1 } } «vision:assistance-use:0.1.1.md» }
   { { Vision context-modules Number.{ 0 0 1 } } «vision:context-modules:0.0.1.md» }
   { { Vision belief-nexus Number.{ 0 0 1 } } «vision:belief-nexus:0.0.1.md» }
   { { Vision book Number.{ 0 0 0 } } «vision:book:0.0.0.md» }
@@ -51,7 +53,6 @@
   { { Vision concept-equalizing Number.{ 0 0 1 } } «vision:concept-equalizing:0.0.1.md» }
   { { Vision claude-tool-groups Number.{ 0 0 1 } } «vision:claude-tool-groups:0.0.1.md» }
   { { Vision codex-tool-groups Number.{ 0 0 1 } } «vision:codex-tool-groups:0.0.1.md» }
-  { { Vision committer-use Number.{ 0 0 1 } } «vision:committer-use:0.0.1.md» }
   { { Vision committing Number.{ 0 0 1 } } «vision:committing:0.0.1.md» }
   { { Vision complex Number.{ 1 0 0 } } «vision:complex:1.0.0.md» }
   { { Vision criomos Number.{ 0 0 0 } } «vision:criomos:0.0.0.md» }
@@ -89,7 +90,6 @@
   { { Vision flow-nexus-messaging Number.{ 0 0 1 } } «vision:flow-nexus-messaging:0.0.1.md» }
   { { Vision flow-nexus-upgrade Number.{ 0 0 1 } } «vision:flow-nexus-upgrade:0.0.1.md» }
   { { Vision flow-socket-link Number.{ 0 0 1 } } «vision:flow-socket-link:0.0.1.md» }
-  { { Vision gathering-use Number.{ 0 0 1 } } «vision:gathering-use:0.0.1.md» }
   { { Vision git-server Number.{ 0 0 1 } } «vision:git-server:0.0.1.md» }
   { { Vision jupiter Number.{ 0 0 1 } } «vision:jupiter:0.0.1.md» }
   { { Vision harness-nexus Number.{ 0 0 1 } } «vision:harness-nexus:0.0.1.md» }
@@ -147,7 +147,6 @@
   { { Vision symbols Number.{ 0 0 1 } } «vision:symbols:0.0.1.md» }
   { { Vision venus Number.{ 0 0 1 } } «vision:venus:0.0.1.md» }
   { { Vision sun Number.{ 0 0 1 } } «vision:sun:0.0.1.md» }
-  { { Vision system-design-use Number.{ 0 0 1 } } «vision:system-design-use:0.0.1.md» }
   { { Vision system-one Number.{ 0 0 1 } } «vision:system-one:0.0.1.md» }
   { { Vision testing Number.{ 0 0 1 } } «vision:testing:0.0.1.md» }
   { { Vision thread-management Number.{ 0 0 1 } } «vision:thread-management:0.0.1.md» }
@@ -184,7 +183,7 @@
   { { Rationale single-minded-thread Number.{ 0 0 0 } } «rationale:single-minded-thread:0.0.0.md» }
   { { Vision rewind Number.{ 0 0 0 } } «vision:rewind:0.0.0.md» }
   { { Rationale rewind Number.{ 0 0 0 } } «rationale:rewind:0.0.0.md» }
-  { { Knowledge mermaid-kinds Number.{ 0 0 0 } } «knowledge:mermaid-kinds:0.0.0.md» }
+  { { Knowledge mermaid-kinds Number.{ 0 0 1 } } «knowledge:mermaid-kinds:0.0.1.md» }
   { { Vision media-center Number.{ 0 0 0 } } «vision:media-center:0.0.0.md» }
   { { Intent representation Number.{ 0 1 0 } } «intent:representation:0.1.0.md» }
   { { Intent context-module-design Number.{ 0 1 0 } } «intent:context-module-design:0.1.0.md» }

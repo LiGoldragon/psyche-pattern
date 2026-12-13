@@ -1,5 +1,5 @@
 ---
-module: vision:assistance-use:0.1.1
+module: intent:assistance-use:0.1.0
 description: So that a question comes back answered.
 ---
 
