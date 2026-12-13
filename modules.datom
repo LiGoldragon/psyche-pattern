@@ -179,5 +179,4 @@
   { { Intent representation Number.{ 0 1 0 } } «intent:representation:0.1.0.md» }
   { { Intent direction Number.{ 0 1 0 } } «intent:direction:0.1.0.md» }
   { { Intent context-module-design Number.{ 0 1 0 } } «intent:context-module-design:0.1.0.md» }
-  { { Intent design-faculty Number.{ 2 1 0 } } «intent:design-faculty:2.1.0.md» }
-  { { Vision communication-nexus Number.{ 0 0 0 } } «vision:communication-nexus:0.0.0.md» } ]
+  { { Intent design-faculty Number.{ 2 1 0 } } «intent:design-faculty:2.1.0.md» } ]
