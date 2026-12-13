@@ -1,5 +1,5 @@
 ---
-module: intent:design-faculty:0
+module: intent:design:0
 role: Design
 description: What a design thread says, asks and sends.
 ---

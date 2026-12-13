@@ -1,21 +1,21 @@
 [ { { Intent context-modules Number.{ 0 0 0 } } «intent:context-modules:0.0.0.md» }
   { { Intent code-design Number.{ 0 0 0 } } «intent:code-design:0.0.0.md» }
   { { Intent coding-fibers Number.{ 0 0 0 } } «intent:coding-fibers:0.0.0.md» }
-  { { Intent committer-conduct Number.{ 0 0 0 } } «intent:committer-conduct:0.0.0.md» }
+  { { Intent committer Number.{ 0 0 0 } } «intent:committer:0.0.0.md» }
   { { Intent configuration Number.{ 0 0 0 } } «intent:configuration:0.0.0.md» }
   { { Intent coordination Number.{ 0 0 0 } } «intent:coordination:0.0.0.md» }
   { { Intent cosmology Number.{ 0 0 0 } } «intent:cosmology:0.0.0.md» }
   { { Intent cosmology Number.{ 1 0 0 } } «intent:cosmology:1.0.0.md» }
-  { { Intent design-faculty Number.{ 0 0 0 } } «intent:design-faculty:0.0.0.md» }
-  { { Intent design-faculty Number.{ 2 0 0 } } «intent:design-faculty:2.0.0.md» }
-  { { Intent design-faculty Number.{ 2 2 0 } } «intent:design-faculty:2.2.0.md» }
-  { { Intent design-faculty Number.{ 2 3 0 } } «intent:design-faculty:2.3.0.md» }
+  { { Intent design Number.{ 0 0 0 } } «intent:design:0.0.0.md» }
+  { { Intent design Number.{ 2 0 0 } } «intent:design:2.0.0.md» }
+  { { Intent design Number.{ 2 2 0 } } «intent:design:2.2.0.md» }
+  { { Intent design Number.{ 2 3 0 } } «intent:design:2.3.0.md» }
   { { Intent design-faculty-communication Number.{ 0 0 0 } } «intent:design-faculty-communication:0.0.0.md» }
   { { Intent design-use Number.{ 0 0 0 } } «intent:design-use:0.0.0.md» }
   { { Intent distillation Number.{ 0 0 0 } } «intent:distillation:0.0.0.md» }
-  { { Intent gathering-conduct Number.{ 0 0 0 } } «intent:gathering-conduct:0.0.0.md» }
-  { { Intent heartbeat-conduct Number.{ 0 0 0 } } «intent:heartbeat-conduct:0.0.0.md» }
-  { { Intent implementer-flow Number.{ 0 0 0 } } «intent:implementer-flow:0.0.0.md» }
+  { { Intent gathering Number.{ 0 0 0 } } «intent:gathering:0.0.0.md» }
+  { { Intent heartbeat Number.{ 0 0 0 } } «intent:heartbeat:0.0.0.md» }
+  { { Intent implementer Number.{ 0 0 0 } } «intent:implementer:0.0.0.md» }
   { { Intent implementing-the-vision Number.{ 0 0 0 } } «intent:implementing-the-vision:0.0.0.md» }
   { { Intent living Number.{ 0 0 0 } } «intent:living:0.0.0.md» }
   { { Intent module-versioning Number.{ 0 0 0 } } «intent:module-versioning:0.0.0.md» }
@@ -182,4 +182,4 @@
   { { Intent representation Number.{ 0 1 0 } } «intent:representation:0.1.0.md» }
   { { Intent direction Number.{ 0 1 0 } } «intent:direction:0.1.0.md» }
   { { Intent context-module-design Number.{ 0 1 0 } } «intent:context-module-design:0.1.0.md» }
-  { { Intent design-faculty Number.{ 2 1 0 } } «intent:design-faculty:2.1.0.md» } ]
+  { { Intent design Number.{ 2 1 0 } } «intent:design:2.1.0.md» } ]

@@ -1,5 +1,5 @@
 ---
-module: intent:design-faculty:2.1.0
+module: intent:design:2.1.0
 role: Design
 ---
 

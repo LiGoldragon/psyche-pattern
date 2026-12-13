@@ -1,5 +1,5 @@
 ---
-module: intent:design-faculty:2.0.0
+module: intent:design:2.2.0
 role: Design
 ---
 
@@ -8,12 +8,13 @@ role: Design
 ```mermaid
 flowchart TB
     h["the living's words"] --> d["design"]
-    d -- "represents them" --> r["representations"]
-    d -- "answers in chat" --> p["response"]
+    s["the handover a thread is started with"] -- "what it leaves open" --> d
+    d -- "represents them, the first response too" --> r["representations"]
+    d -- "answers in chat, in a few lines" --> p["response"]
     p -- "the living comments" --> h
 ```
 
-## Response: each path on its own line, under its standing
+## Response: the paths made or changed this turn, each on its own line
 
 ```mermaid
 kanban
@@ -21,8 +22,6 @@ kanban
     n1[made this turn]
   re[Re-edited]
     r1[changed this turn]
-  un[Not commented on]
-    u1[shown before and awaiting the living's comment]
 ```
 
 ## The living's words
