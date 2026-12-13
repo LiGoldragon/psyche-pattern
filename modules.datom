@@ -31,6 +31,7 @@
   { { Vision anatomy Number.{ 0 0 0 } } «vision:anatomy:0.0.0.md» }
   { { Vision aspects Number.{ 0 0 0 } } «vision:aspects:0.0.0.md» }
   { { Vision assistance-use Number.{ 0 0 0 } } «vision:assistance-use:0.0.0.md» }
+  { { Vision assistance-use Number.{ 0 1 0 } } «vision:assistance-use:0.1.0.md» }
   { { Vision context-modules Number.{ 0 0 0 } } «vision:context-modules:0.0.0.md» }
   { { Vision belief-nexus Number.{ 0 0 0 } } «vision:belief-nexus:0.0.0.md» }
   { { Vision book Number.{ 0 0 0 } } «vision:book:0.0.0.md» }
