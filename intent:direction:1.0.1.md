@@ -1,8 +1,7 @@
 ---
-module: intent:direction:1.0.0
+module: intent:direction:1.0.1
 role: Direction
 description: What any direction is about.
-dependencies: []
 ---
 
 ## A direction
