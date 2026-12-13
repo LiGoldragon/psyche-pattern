@@ -176,4 +176,7 @@
   { { Rationale rewind Number.{ 0 0 0 } } «rationale:rewind:0.0.0.md» }
   { { Knowledge mermaid-kinds Number.{ 0 0 0 } } «knowledge:mermaid-kinds:0.0.0.md» }
   { { Vision media-center Number.{ 0 0 0 } } «vision:media-center:0.0.0.md» }
-]
+  { { Intent representation Number.{ 0 1 0 } } «intent:representation:0.1.0.md» }
+  { { Intent direction Number.{ 0 1 0 } } «intent:direction:0.1.0.md» }
+  { { Intent context-module-design Number.{ 0 1 0 } } «intent:context-module-design:0.1.0.md» }
+  { { Intent design-faculty Number.{ 2 1 0 } } «intent:design-faculty:2.1.0.md» } ]
