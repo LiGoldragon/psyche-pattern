@@ -11,7 +11,6 @@
   { { Intent design-faculty-communication Number.{ 0 0 0 } } «intent:design-faculty-communication:0.0.0.md» }
   { { Intent design-filing Number.{ 0 0 0 } } «intent:design-filing:0.0.0.md» }
   { { Intent design-use Number.{ 0 0 0 } } «intent:design-use:0.0.0.md» }
-  { { Intent direction-conduct Number.{ 0 0 0 } } «intent:direction-conduct:0.0.0.md» }
   { { Intent distillation Number.{ 0 0 0 } } «intent:distillation:0.0.0.md» }
   { { Intent gathering-conduct Number.{ 0 0 0 } } «intent:gathering-conduct:0.0.0.md» }
   { { Intent heartbeat-conduct Number.{ 0 0 0 } } «intent:heartbeat-conduct:0.0.0.md» }
