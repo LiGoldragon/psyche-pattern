@@ -1,0 +1,141 @@
+---
+description: Horizon, the cluster state it answers, or where a sandbox virtual machine runs.
+---
+
+## Horizon is a proper Nexus
+
+Horizon becomes a proper Nexus, so that the current state of the
+cluster is queried from it.
+
+## A sandbox virtual machine is a feature of a node
+
+A virtual machine runs on a node, and sandboxing is a feature a node
+has. Which node has it is known by querying Horizon.
+
+## Generic nodes
+
+A generic node is defined once, for every cluster, in the Horizon
+configuration repository, criomos-horizon-config, which holds the
+generic node definitions with their names; a cluster selects the
+generic nodes it uses by name, and Horizon merges them into the
+cluster when it composes the definition. The generic nodes reach
+Lojix as an external input, hardcoded nowhere. What a generic node
+does is implemented gated by its kind.
+
+A live installation image is a generic node: a minimal node, TTY
+alone, fast to build, holding the allowed SSH keys and an encrypted
+default login for opening a terminal by hand; it is deterministically
+named, as long as the name needs to be, in versions, minimal and
+graphical, and appears in the rendered horizon without being in the
+cluster data.
+
+```ethos
+LiveDefinition.{}
+NodeVariant.[
+  Live.LiveDefinition
+  Installation.Installation ]
+GenericNodeNames.⟦ NodeName ⟧
+GenericNodes.⟦ NodeDefinition ⟧
+ClusterDefinition.{
+  ClusterName
+  ClusterNodes
+  GenericNodeNames
+  Users
+  Domains
+  ClusterTrust }
+HorizonConfiguration.{
+  GenericNodes
+  DomainConfiguration }
+HorizonDefinition.{
+  HorizonConfiguration
+  ClusterDefinition }
+```
+
+GenericNodeNames is the cluster's selection, by name; GenericNodes is the catalogue, in criomos-horizon-config; and a HorizonDefinition is what Horizon composes from the two.
+
+The first value below is criomos-horizon-config, the catalogue, two live installation images; the second is goldragon/cluster-definition.datom, where the cluster selects both.
+
+```datom
+{ [ { live-install-graphical
+      Live.{}
+      Min
+      Min
+      Metal.{
+        X86_64
+        { 2
+          None
+          None
+          None
+          None
+          Some.installer-media } }
+      { Qwerty None }
+      { [] None None [] None }
+      { ssh-ed25519-installer-graphical
+        None
+        None }
+      Some.True
+      [ Graphical.{} ]
+      None }
+    { live-install-minimal
+      Live.{}
+      Min
+      Min
+      Metal.{
+        X86_64
+        { 2
+          None
+          None
+          None
+          None
+          Some.installer-media } }
+      { Qwerty None }
+      { [] None None [] None }
+      { ssh-ed25519-installer-minimal
+        None
+        None }
+      Some.True
+      []
+      None } ]
+  { criome
+    [ goldragon.criome.net ] } }
+[ live-install-graphical live-install-minimal ]
+```
+
+## A node type is the mutually exclusive variant alone
+
+A node type is only the very high-level, mutually exclusive kind of
+variant separation: a live node is not an installed node. Everything
+else a node does is a capability.
+
+```mermaid
+flowchart TB
+    c["criomos-horizon-config: the generic nodes"] -- "composed with" --> h["HorizonDefinition"]
+    g["goldragon: the cluster, naming the generic nodes it uses"] -- "composed with" --> h
+    h -- "projected per node, read by" --> l["Lojix, CriomOS"]
+```
+
+## What Nix receives
+
+```mermaid
+flowchart TB
+    h["what Nix receives: the data Lojix generates for the one node being built"] -- "every decision" --> v["a value ready to use: the Nix code works nothing out, and tests nothing against a list"]
+    h -- "each value" --> n["named plainly for what it is: the name is its whole documentation"]
+    h -- "a capability of the node, or of a user's entry there" --> b["a boolean under its own name"]
+    h -- "its shape" --> j["the JSON tree Nix consumes: shaped by Horizon, in Rust"]
+```
+
+Tentative:
+
+```json
+{
+  "node": { "behavesAs": { "center": true } },
+  "user": {
+    "hasEnabled": {
+      "agentStack": true,
+      "codexCandidate": false,
+      "stableCodex": false,
+      "nexusDevelopment": true
+    }
+  }
+}
+```

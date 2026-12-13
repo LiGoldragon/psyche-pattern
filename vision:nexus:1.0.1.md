@@ -1,0 +1,124 @@
+---
+description: A Nexus, its four dialects of Ethos, and the translator that holds its words.
+---
+
+# A Nexus
+
+A Nexus is an organization of organisms, written in four dialects of Ethos.
+
+| dialect | holds |
+|---|---|
+| Signal | what it says |
+| Matrix | what it remembers |
+| Emission | what it sends where it has no Signal contract |
+| Organization | its organisms, and the organs of each |
+
+The Source Nexus, whole:
+
+```ethos
+Signal
+[ nexus:[ Unobserved ] ]
+[ Track.{ Repository Reference } ]
+[ Tracked.Revision
+  Unresolved.Integer
+  Unobserved ]
+[ Git.String
+  Repository.String
+  Reference.String
+  Revision.String ]
+```
+
+```ethos
+Matrix
+[ source:[ Repository Reference Revision ] ]
+[ Pins.⟦ Pin ⟧
+  Pin.{ Repository Reference Revision } ]
+```
+
+```ethos
+Emission
+[ source:[ Git Repository Reference Revision ] ]
+[ Resolve.{ Git Repository Reference } ]
+[ Resolution.[
+    Resolved.Revision
+    Unresolved.Integer ] ]
+[]
+```
+
+Its logic runs in the organic runtime (actor runtime), which is still to be designed.
+
+A Nexus holds no string. Its translator, a program beside it, holds every word: it reads a datom into an input and writes the output back as a datom, and it turns each emission into its call and what returned into its outcome.
+
+```sh
+source 'Track.{ «https://example.org/ethos.git» main }'
+Tracked.4f2a9c1
+```
+
+A translator is three things: the translator library, the same for every Nexus; the code generated from the Nexus's Emission; and one function for each emission, which makes its call.
+
+```rust
+impl Emittable for Resolve {
+    type Outcome = Resolution;
+    fn emit(&self) -> Resolution { self.git.remote_revision(&self.repository, &self.reference) }
+}
+```
+
+A command line is a typed value: a variant for each subcommand, a field for each argument.
+
+```ethos
+Types
+[ Program.String
+  Verb.[ List Show ]
+  Argument.[ Name.String Quiet ]
+  Command.{
+    Program
+    Verb
+    ⟦ Argument ⟧ } ]
+```
+
+```datom
+Command.{
+  «/example/bin/tool»
+  Show
+  [ Name.«notes» Quiet ] }
+```
+
+An emission ends in its own outcome, or unobserved.
+
+```ethos
+Types
+[ Rejection.[ Unadmitted Undecodable ]
+  Unobserved.[
+    Unsubmitted
+    Rejected.Rejection
+    Unanswered ] ]
+```
+
+Unsubmitted: no translator took the emission. Rejected: the translator refused it before the call. In both, nothing was done. Unanswered: the connection closed before the outcome, and the call may have been made.
+
+A Nexus starts with one datom, its place, and reads nothing from the environment.
+
+```ethos
+Types
+[ PlaceName.String
+  Place.{
+    PlaceName
+    Runtime.String
+    State.String } ]
+```
+
+```datom
+{ main
+  /run/user/1000/nexus/main
+  /home/example/.local/state/nexus/main }
+```
+
+Its CLI is named for the component and takes one datom. The meta CLI sets one value at a time.
+
+```sh
+source-meta 'Configure.Git.«/example/bin/git»'
+```
+
+A value a person sets is kept in the Matrix and reaches the translator inside the emission. The translator keeps nothing.
+
+Between two Nexuses there is Signal, never text. Every exchange is one connection, dialed by the side that begins it.

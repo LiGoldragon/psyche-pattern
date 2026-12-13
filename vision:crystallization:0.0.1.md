@@ -1,0 +1,96 @@
+---
+description: A crystallization, what a flow keeps of his words until they are purified, and their purification into a context module.
+user-only: true
+---
+
+Vision is raw, crystallized or purified. Raw vision is the living's words as he spoke them. Crystallized vision is the load-bearing part of them, given structure and kept by a flow in its crystallization. Purified vision is the self-standing statements in a context module, which every flow using the vision loads.
+
+```mermaid
+flowchart TB
+    r["raw vision: his words as spoken"] -- "a flow crystallizes" --> c["crystallized vision: the load-bearing part, kept by the flow"]
+    c -- "is purified, on his approval" --> p["purified vision: statements in a context module"]
+    p -- "is loaded by" --> f["every flow using the vision"]
+```
+
+## A proposal names each statement's destination
+
+A purification proposal says, for every statement, the topic it goes to; a statement under the wrong topic is corrected by a purification edit of its own.
+
+## A statement carries what the living said
+
+A purified statement carries what the living said and nothing beyond it. A small ruling makes a small statement.
+
+## Designing model behavior is vision
+
+Designing model behavior is vision, and a correction of an agent's
+conduct is vision.
+
+## Statements are positive
+
+A purified statement says what is and what is wanted, in positive terms only.
+
+## Purified vision is up to date
+
+Purified vision is up to date: it states what is wanted of the subject now.
+
+## Purification
+
+Purification re-articulates what the living said into self-standing statements and merges each with what is already purified, so the whole stays cohesive and the new reads as if always written with the original context.
+
+A purified statement stands on its own words.
+
+Every term in a purified statement is defined. Define the term first. A statement about code carries the code: a purified statement on a syntax, a type, a kind, or a wire form shows example code, because machines think in code and the next machine to read it must understand.
+
+Vision code is written in the stacks the system is built in: Ethos and Datom first, then Rust and Nix; where a design depends on how any of them is used, the statement carries that code.
+
+A purified statement lands as lines in a vision- or intent- skill's authored source.
+
+## A crystallization
+
+A crystallization is the vision crystallization, crystallization for short: what a Crystallizer keeps of his vision that is purified into no context module, and only what is load-bearing. It holds his vision and nothing else. What he said only to be understood is left out.
+
+A Crystallizer is a flow of the Psyche aspect, of any topic, that speaks with the living and crystallizes his vision. What a Crystallizer leaves for the flow that follows it is its crystallization, and that alone.
+
+His words stand in guillemets, and the flow's own words around them compose the sentence so that it reads. Where his raw words would not read, the flow gives a pseudo quote, his meaning in tidied words, in square brackets, alone. Square brackets inside guillemets mark a pseudo quote inside a quote.
+
+```text
+He wants the form kept to «that which is load-bearing», because [raw speech is convoluted].
+He would be «careful» with [an Opus that infers [as little as possible]].
+```
+
+```mermaid
+flowchart TB
+    w["what he said"] -- "load-bearing, in his words" --> g["guillemets"]
+    w -- "load-bearing, would not read raw" --> b["square brackets: a pseudo quote"]
+    w -- "said only to be understood" --> t["stays in the transcript"]
+    g -- "composed by the flow's own words into" --> c["a crystallization"]
+    b -- "composed by the flow's own words into" --> c
+```
+
+A crystallization is kept in parts, one per subject. A part stays until what it represents is purified into a context module; then it drops. What he has not finished explaining is marked so in its part, and the flow that holds it asks him for the rest.
+
+```mermaid
+flowchart TB
+    p["a part of a crystallization"] -- "what it represents is purified into a context module" --> d["drops"]
+    p -- "not yet purified" --> k["kept, through every refresh"]
+    p -- "he has not finished explaining" --> q["marked so; the flow asks him for the rest"]
+```
+
+```mermaid
+flowchart TB
+    v["what he said and wants, not yet purified"] -- "is kept by the Crystallizer he said it to, in" --> c["its crystallization: his vision alone"]
+    c -- "is all that starts" --> s["that Crystallizer's next flow"]
+```
+
+## A crystallization is up to date
+
+When he says otherwise than a part of a crystallization holds, the part is rewritten as he now wants it, and the earlier saying leaves it.
+
+```mermaid
+flowchart TB
+    n["his newer word on a subject"] -- "contradicts" --> o["what the part holds"]
+    o -- "is rewritten as" --> p["the part as he now wants it"]
+    o -- "the earlier saying" --> t["stays in the transcript"]
+```
+
+This module is given to every Crystallizer, in its first prompt, and to no other flow; it is listed as a skill to none.

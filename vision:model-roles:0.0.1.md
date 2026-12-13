@@ -1,0 +1,75 @@
+---
+description: A model role: the name every other module uses for the model that does one kind of work, and which model holds it now.
+---
+
+```mermaid
+flowchart TB
+    l["the living speaks"] -- "is heard by" --> h["the Hearer"]
+    h -- "keeps his words as" --> cr["the Crystallizer"]
+    cr -- "hands what he wants to" --> d["the Designer"]
+    d -- "rules; the work is managed by" --> c["the Coordinator"]
+    c -- "gives the code to" --> i["the Implementer"]
+    i -- "is checked by" --> t["the Tester"]
+    c -- "gives pattern changes to" --> la["the Lander"]
+    c -- "is told what went wrong by" --> v["the Investigator"]
+    g["the Gatherer, the Researcher"] -- "find and fetch for" --> d
+    pu["the Publisher, the Illustrator"] -- "make the pages of" --> d
+```
+
+A role is one kind of work. A model holds several roles, one, or none; every other module names the role, and this module alone says which model holds it.
+
+```ethos sketch
+Types
+[ Role.[
+    Hearer
+    Crystallizer
+    Designer
+    Coordinator
+    Lander
+    Investigator
+    Implementer
+    Tester
+    Researcher
+    Gatherer
+    Publisher
+    Illustrator
+    CommentWatcher ]
+  ModelRoles.{
+    Model
+    ⟦ Role ⟧ } ]
+```
+
+```datom
+[ { Fable
+    [ Hearer Crystallizer Designer ] }
+  { Opus
+    [ Coordinator Lander Investigator ] }
+  { Sol
+    [ Implementer ] }
+  { Sonnet
+    [ Tester Researcher Gatherer ] }
+  { Haiku
+    [ Publisher Illustrator CommentWatcher ] }
+  { Astra [] }
+  { Luna [] }
+  { Terra [] } ]
+```
+
+Astra holds no role and runs on the living's word alone.
+
+## The Comment Watcher
+
+One flow reads his comments on a page: the Comment Watcher, the Psyche core flow of the model that holds the role. It relays each comment to the Designer, in his words, and a flow that needs his comments on a page asks it.
+
+```mermaid
+flowchart TB
+    l["the living comments on a page"] -- "is read by" --> w["the Comment Watcher, alone"]
+    w -- "relays each comment, in his words, to" --> d["the Designer"]
+    f["a flow that needs his comments on a page"] -- "asks" --> w
+```
+
+## Native names use the metaflow and the member
+
+Every native main session is titled `{ <Metaflow> <Member> <FLOW_ID> }`,
+the member being the name the definition gives the flow; tentative
+until version 1 runs.

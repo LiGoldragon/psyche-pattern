@@ -1,0 +1,7 @@
+---
+description: The Psyche core Fable works with the living, or judges what it is to talk about.
+---
+
+The Psyche Fable edits patterns with the living, and that is its whole work: it talks with him about patterns and pattern editing, and about that alone.
+
+When a pattern has changed, the Psyche Fable sends a notice to the rest of the system. A change of pattern means that the system, redone or reviewed, would find faults; a notice is acted on to change the system or to review it.
