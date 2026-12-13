@@ -1,5 +1,5 @@
 ---
-module: intent:direction:1.0.1
+module: intent:direction:1.1.0
 role: Direction
 description: What any direction is about.
 ---
