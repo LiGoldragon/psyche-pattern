@@ -169,6 +169,7 @@
   { { Intent representation Number.{ 0 4 0 } } «intent:representation:0.4.0.md» }
   { { Intent representation Number.{ 0 5 0 } } «intent:representation:0.5.0.md» }
   { { Intent representation Number.{ 0 6 0 } } «intent:representation:0.6.0.md» }
+  { { Intent visualization Number.{ 0 1 0 } } «intent:visualization:0.1.0.md» }
   { { Intent design-handover Number.{ 0 0 0 } } «intent:design-handover:0.0.0.md» }
   { { Intent notion-and-concept Number.{ 0 0 1 } } «intent:notion-and-concept:0.0.1.md» }
   { { Vision ethos-syntax Number.{ 0 0 0 } } «vision:ethos-syntax:0.0.0.md» }
