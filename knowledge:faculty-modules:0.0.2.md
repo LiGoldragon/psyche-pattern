@@ -7,7 +7,7 @@ dependencies: []
 |---|---|---|
 | every faculty | intent:living:0, intent:relaying-the-living:0, intent:work:0, intent:configuration:0, knowledge:flow-messaging:0 | |
 | design | intent:design:2.3.0, intent:representation:0, intent:psyche-purification:0 | any notion; knowledge:offload:0 |
-| direction | intent:direction:0 | any notion |
+| direction | intent:direction:1 | any notion |
 | coordination | intent:coordination:0 | any notion |
 | implementation | intent:coding-fibers:0, intent:code-design:0, knowledge:offload:0 | |
 
