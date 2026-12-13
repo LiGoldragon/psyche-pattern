@@ -160,6 +160,7 @@
   { { Knowledge flow-control Number.{ 0 0 0 } } «knowledge:flow-control:0.0.0.md» }
   { { Knowledge flow-messaging Number.{ 0 0 0 } } «knowledge:flow-messaging:0.0.0.md» }
   { { Knowledge flow-message-replies Number.{ 0 0 0 } } «knowledge:flow-message-replies:0.0.0.md» }
+  { { Knowledge message-delivery Number.{ 0 1 0 } } «knowledge:message-delivery:0.1.0.md» }
   { { Intent representation Number.{ 0 0 0 } } «intent:representation:0.0.0.md» }
   { { Intent representation Number.{ 0 3 0 } } «intent:representation:0.3.0.md» }
   { { Intent representation Number.{ 0 4 0 } } «intent:representation:0.4.0.md» }
