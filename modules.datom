@@ -159,7 +159,7 @@
   { { Vision weaving Number.{ 0 0 1 } } «vision:weaving:0.0.1.md» }
   { { Vision x11 Number.{ 0 0 1 } } «vision:x11:0.0.1.md» }
   { { Knowledge active-projects Number.{ 0 0 1 } } «knowledge:active-projects:0.0.1.md» }
-  { { Knowledge faculty-modules Number.{ 0 0 3 } } «knowledge:faculty-modules:0.0.3.md» }
+  { { Knowledge faculty-modules Number.{ 0 0 4 } } «knowledge:faculty-modules:0.0.4.md» }
   { { Knowledge flow-control Number.{ 0 0 0 } } «knowledge:flow-control:0.0.0.md» }
   { { Knowledge flow-messaging Number.{ 0 0 1 } } «knowledge:flow-messaging:0.0.1.md» }
   { { Knowledge flow-message-replies Number.{ 0 0 1 } } «knowledge:flow-message-replies:0.0.1.md» }
