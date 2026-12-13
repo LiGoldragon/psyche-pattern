@@ -9,6 +9,7 @@
   { { Intent design-faculty Number.{ 0 0 0 } } «intent:design-faculty:0.0.0.md» }
   { { Intent design-faculty Number.{ 2 0 0 } } «intent:design-faculty:2.0.0.md» }
   { { Intent design-faculty Number.{ 2 2 0 } } «intent:design-faculty:2.2.0.md» }
+  { { Intent design-faculty Number.{ 2 3 0 } } «intent:design-faculty:2.3.0.md» }
   { { Intent design-faculty-communication Number.{ 0 0 0 } } «intent:design-faculty-communication:0.0.0.md» }
   { { Intent design-use Number.{ 0 0 0 } } «intent:design-use:0.0.0.md» }
   { { Intent distillation Number.{ 0 0 0 } } «intent:distillation:0.0.0.md» }
