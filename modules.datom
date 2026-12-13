@@ -159,6 +159,7 @@
   { { Knowledge flow-messaging Number.{ 0 0 0 } } «knowledge:flow-messaging:0.0.0.md» }
   { { Knowledge flow-message-replies Number.{ 0 0 0 } } «knowledge:flow-message-replies:0.0.0.md» }
   { { Intent representation Number.{ 0 0 0 } } «intent:representation:0.0.0.md» }
+  { { Intent representation Number.{ 0 3 0 } } «intent:representation:0.3.0.md» }
   { { Intent design-handover Number.{ 0 0 0 } } «intent:design-handover:0.0.0.md» }
   { { Intent notion-and-concept Number.{ 0 0 0 } } «intent:notion-and-concept:0.0.0.md» }
   { { Vision ethos-syntax Number.{ 0 0 0 } } «vision:ethos-syntax:0.0.0.md» }
