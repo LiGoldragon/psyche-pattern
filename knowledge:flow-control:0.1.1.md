@@ -34,21 +34,21 @@ Make each change to a permaflow's configuration live and in its authored record 
 
 `RefreshQueued` records the refresh for the flow's next rest. `Refreshed` names the ended predecessor when no successor starts at once. `ReapPending` records a confirmed successor whose predecessor is still to be cleaned up.
 
-The address in these commands is an example. Before holding, `flow 'Current.{ Mind exampleSeat Sol }'` names the flow now at the address. While it is current, that flow saves its handover with `Keep`, sees `Kept`, and checks the section with `Read`; an operator reads the handover without contacting the flow.
+`<address>` in these commands is the permaflow's address, `{ Aspect topic Model }`, as `flow-meta 'Configuration'` gives it. Before holding, `flow 'Current.<address>'` names the flow now at the address. While it is current, that flow saves its handover with `Keep`, sees `Kept`, and checks the section with `Read`; an operator reads the handover without contacting the flow.
 
 ```sh
-flow 'Keep.{ { Mind exampleSeat Sol } { «Handover» «Work and next action» «The handover body» } }'
-flow 'Read.{ Mind exampleSeat Sol }'
+flow 'Keep.{ <address> { «Handover» «Work and next action» «The handover body» } }'
+flow 'Read.<address>'
 ```
 
 With the handover present and the refresh authorized, the same address is used throughout, each reply confirmed before the next command:
 
 ```sh
-flow-meta 'HoldPermaflow.{ Mind exampleSeat Sol }'
-flow 'Refresh.{ Mind exampleSeat Sol }'
-flow-meta 'Inspect.{ Mind exampleSeat Sol }'
-flow-meta 'ReleasePermaflow.{ Mind exampleSeat Sol }'
-flow-meta 'Inspect.{ Mind exampleSeat Sol }'
+flow-meta 'HoldPermaflow.<address>'
+flow 'Refresh.<address>'
+flow-meta 'Inspect.<address>'
+flow-meta 'ReleasePermaflow.<address>'
+flow-meta 'Inspect.<address>'
 ```
 
 The release lets Flow take up the pending refresh at its safe boundary. The last inspection, or `Current`, shows a different FlowId at the same address; an on-demand address may instead be asleep until a waking request. `flow-meta 'ReadEvents.<FlowId>'` reads a successor's recorded events without sending it work. `Keep`, `Read`, `Current`, `Refresh` and the meta commands are requests to the Nexus and prompt no flow.

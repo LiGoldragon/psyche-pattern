@@ -153,9 +153,9 @@
   { { Vision x11 Number.{ 0 1 0 } } «vision:x11:0.1.0.md» }
   { { Knowledge active-projects Number.{ 0 1 0 } } «knowledge:active-projects:0.1.0.md» }
   { { Knowledge faculty-modules Number.{ 0 1 0 } } «knowledge:faculty-modules:0.1.0.md» }
-  { { Knowledge flow-control Number.{ 0 1 0 } } «knowledge:flow-control:0.1.0.md» }
-  { { Knowledge flow-messaging Number.{ 0 1 0 } } «knowledge:flow-messaging:0.1.0.md» }
-  { { Knowledge flow-message-replies Number.{ 0 1 0 } } «knowledge:flow-message-replies:0.1.0.md» }
+  { { Knowledge flow-control Number.{ 0 1 1 } } «knowledge:flow-control:0.1.1.md» }
+  { { Knowledge flow-messaging Number.{ 0 1 1 } } «knowledge:flow-messaging:0.1.1.md» }
+  { { Knowledge flow-message-replies Number.{ 0 1 1 } } «knowledge:flow-message-replies:0.1.1.md» }
   { { Knowledge message-delivery Number.{ 0 1 1 } } «knowledge:message-delivery:0.1.1.md» }
   { { Intent representation Number.{ 0 7 0 } } «intent:representation:0.7.0.md» }
   { { Intent visualization Number.{ 0 1 0 } } «intent:visualization:0.1.0.md» }

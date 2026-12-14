@@ -9,7 +9,7 @@ A request goes to the `flow` command or the Flow MCP tool; the Datom is the same
 Metaflows
 Listed.[
   { Direction System }
-  { Direction Code } ]
+  { Code FlowNexus } ]
 ```
 
 ```datom
@@ -40,35 +40,35 @@ SendAccepted.{ k7ph 1822 Queued }
 
 ```datom
 Send.{
-  { Direction Code }
+  { Code FlowNexus }
   Task.{ 30 «Review the fix.» } }
 SendAccepted.{ m2x9 1823 Queued }
 ```
 
 ```datom
 Question.{
-  { Operation Assistance }
+  { Assistance Sol }
   k7ph
   «Is the build green?» }
 Send.{
-  { Operation Assistance }
+  { Assistance Sol }
   Result.{ k7ph «Yes, green.» } }
 ```
 
 ```datom
 Task.{
-  { Operation Assistance }
+  { Assistance Sol }
   m2x9
   30
   «Review the fix.» }
 Send.{
-  { Operation Assistance }
+  { Assistance Sol }
   Done.{ m2x9 «Reviewed.» } }
 ```
 
 ```datom
 Interrupt.{
-  { Direction Code }
+  { Code FlowNexus }
   Order.«Stop the deploy.» }
 ```
 
@@ -95,7 +95,7 @@ SendSeveral.[
     { Direction System }
     Notice.«It's landed.» }
   ToSeveral.{
-    [ { Direction Code }
+    [ { Code FlowNexus }
       { Field gathering Luna } ]
     Question.«Is the build green?» } ]
 SentSeveral.[

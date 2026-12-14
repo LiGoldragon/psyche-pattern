@@ -118,9 +118,9 @@ herdr agent prompt <pane> "$text"    # the message, written as a delivered datom
 The text is a delivered message, with its sender, so the recipient reads it as any other:
 
 ```datom
-[ { Sender.{ Psyche core Opus }
+[ { Sender.{ Psyche direction Opus }
     Soft.Notice.
-      «Relayed from Mind core Astra, its words: …» } ]
+      «Relayed from Code FlowNexus, its words: …» } ]
 ```
 
 Herdr answers agent_prompted when the text is submitted: a submission, not a read. The recipient's own reply is the read. A recipient whose Flow address cannot deliver answers through whatever route reaches the sender, and says so in its reply text.
