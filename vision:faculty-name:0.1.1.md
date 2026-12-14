@@ -15,5 +15,5 @@ Types
 ```
 
 ```datom
-Design.System
+Design.General
 ```

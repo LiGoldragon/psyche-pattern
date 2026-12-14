@@ -1,5 +1,5 @@
 ---
-module: intent:direction-design:0.1.0
+module: intent:direction-design:0.1.1
 role: Direction
 description: Direction Design, whose area is the design threads.
 dependencies: [intent:direction:1, intent:design-use:0]
@@ -19,5 +19,5 @@ mindmap
 ```mermaid
 flowchart TB
     w["the living's words on design"] -- "a running design thread has the subject" --> t["that design thread"]
-    w -- "no running design thread has it" --> s["system design"]
+    w -- "no running design thread has it" --> s["general design"]
 ```

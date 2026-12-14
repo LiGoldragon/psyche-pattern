@@ -15,7 +15,7 @@ Signal
 ```datom
 Metaflows
 Listed.[
-  Design.System
+  Design.General
   Design.EthosOne
   Design.NexusOne
   Design.FlowZero
@@ -26,7 +26,7 @@ Listed.[
 ```datom
 MetaflowsWithIds
 ListedWithIds.[
-  { Design.System Awake.bd9c59 }
+  { Design.General Awake.bd9c59 }
   { Design.FlowZero Asleep }
   { Operation.Heartbeat Awake.6e1da2 } ]
 ```
