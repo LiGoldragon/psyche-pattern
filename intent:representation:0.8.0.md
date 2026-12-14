@@ -1,7 +1,6 @@
 ---
-module: intent:representation:0.7.0
+module: intent:representation:0.8.0
 role: Design
-dependencies: [intent:visualization:0]
 ---
 
 ## Made of
@@ -35,10 +34,7 @@ Types
     Code.String ]
   Titled.{ Option<Title> Block }
   Body.⟦ Titled ⟧
-  FlowDirectory.String
-  Subject.String
-  Path.{ FlowDirectory Subject }
-  Representation.{ Path MarkdownFrontMatter Body } ]
+  Representation.{ MarkdownFrontMatter Body } ]
 ```
 
 ## Part
@@ -50,36 +46,12 @@ kanban
   concept[Structure of a concept]
     c1[Ethos]
   parts[Parts acting or cases]
-    p1[visualization]
+    p1[visualization, of the kind that fits]
+    p2[kanban, mind map, flowchart, state diagram, sequence diagram, timeline]
   phrases[Phrases]
     t1[brief title]
-    t2[or inside a visualization]
-    t3[no random id and no hash]
   all[Everything in it]
     e1[is said once, in the name or the description or one part]
-    e2[says what a thing is]
-```
-
-## Holds
-
-```mermaid
-mindmap
-  root((a representation))
-    what is wanted
-      as it stands
-      of one kind
-    a choice still open
-      as its maker's best attempt
-```
-
-## Made and edited
-
-```mermaid
-stateDiagram-v2
-    [*] --> Copied: it changes a module
-    [*] --> Written: it is new
-    Copied --> Written: the copy is edited, whole as it would stand
-    Written --> Shown: its path, in a response
-    Shown --> Written: the living comments
-    Shown --> [*]: the living's word decides
+  changed[A module changed]
+    m1[shown whole]
 ```
