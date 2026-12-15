@@ -173,4 +173,7 @@
   { { Vision rewind Number.{ 0 1 0 } } «vision:rewind:0.1.0.md» }
   { { Rationale rewind Number.{ 0 1 0 } } «rationale:rewind:0.1.0.md» }
   { { Knowledge mermaid-kinds Number.{ 0 1 0 } } «knowledge:mermaid-kinds:0.1.0.md» }
-  { { Vision media-center Number.{ 0 1 0 } } «vision:media-center:0.1.0.md» } ]
+  { { Vision media-center Number.{ 0 1 0 } } «vision:media-center:0.1.0.md» }
+  { { Vision spiritual-context Number.{ 0 1 0 } } «vision:spiritual-context:0.1.0.md» }
+  { { Vision psychic-context Number.{ 0 1 0 } } «vision:psychic-context:0.1.0.md» }
+  { { Vision somatic-context Number.{ 0 1 0 } } «vision:somatic-context:0.1.0.md» } ]
