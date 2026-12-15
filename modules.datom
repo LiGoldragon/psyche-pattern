@@ -142,6 +142,7 @@
   { { Vision system-one Number.{ 0 1 0 } } «vision:system-one:0.1.0.md» }
   { { Vision testing Number.{ 0 1 0 } } «vision:testing:0.1.0.md» }
   { { Vision thread-management Number.{ 0 1 0 } } «vision:thread-management:0.1.0.md» }
+  { { Vision thread-management Number.{ 0 2 0 } } «vision:thread-management:0.2.0.md» }
   { { Vision thread-management-rationale Number.{ 0 1 0 } } «vision:thread-management-rationale:0.1.0.md» }
   { { Vision tool-groups Number.{ 0 1 0 } } «vision:tool-groups:0.1.0.md» }
   { { Vision unison Number.{ 0 1 0 } } «vision:unison:0.1.0.md» }
@@ -155,6 +156,7 @@
   { { Knowledge flow-control Number.{ 0 1 1 } } «knowledge:flow-control:0.1.1.md» }
   { { Knowledge flow-messaging Number.{ 0 1 1 } } «knowledge:flow-messaging:0.1.1.md» }
   { { Knowledge flow-message-replies Number.{ 0 1 1 } } «knowledge:flow-message-replies:0.1.1.md» }
+  { { Knowledge flow-message-replies Number.{ 0 2 0 } } «knowledge:flow-message-replies:0.2.0.md» }
   { { Knowledge message-delivery Number.{ 0 1 1 } } «knowledge:message-delivery:0.1.1.md» }
   { { Intent representation Number.{ 0 8 0 } } «intent:representation:0.8.0.md» }
   { { Intent visualization Number.{ 0 1 0 } } «intent:visualization:0.1.0.md» }
