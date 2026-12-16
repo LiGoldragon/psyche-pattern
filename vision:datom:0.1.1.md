@@ -29,7 +29,7 @@ cannot be mistyped for it, and point, so the ends are visible at any
 size.
 
 ```
-Ada     TheBuildPassedOnTheThirdTry     «12 Rue de la Paix»
+Locked.{ 1 zeusCheck2e404d 2e404d [ /tmp/orchestrate-zeus-check-2e404d ] «round trip on zeus after the 0.39 switch» }
 ```
 
 ## Syntax
@@ -69,8 +69,11 @@ inside the guillemets, where a space is content.
 In the first string below the inner pair is content, and in the second the guillemet is escaped, since nothing balances it.
 
 ```datom
-«Title «The Belief Nexus made small»»
-«an unbalanced \» inside»
+        { Added.«pictures/2.svg» 8 Some.{ datom «DescribedVisualObject.{ centre «what all else turns around» }» } }
+```
+
+```text
+«1 item elided\» ]»
 ```
 
 The same value is written on one line, or going down.

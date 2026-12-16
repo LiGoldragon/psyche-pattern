@@ -72,6 +72,10 @@ Free
 ## Refused
 
 ```ethos
-Types
-[ Held.[ Lock.Lock Free ] ]
+  Roles.{ Vector<RoleDefinition> }
+  RolesDocument.[ Roles.Roles ]
+```
+
+```datom
+Rejected.{ curriculum.ethos { 52 19 } Conceptual.{ [ 1 1 51 1 0 0 ] Payload.Roles } }
 ```

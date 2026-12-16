@@ -54,7 +54,7 @@
   { { Vision criomos-memory-ceiling Number.{ 0 1 1 } } «vision:criomos-memory-ceiling:0.1.1.md» }
   { { Vision curriculum Number.{ 0 1 1 } } «vision:curriculum:0.1.1.md» }
   { { Vision crystallization Number.{ 0 1 0 } } «vision:crystallization:0.1.0.md» }
-  { { Vision datom Number.{ 0 1 0 } } «vision:datom:0.1.0.md» }
+  { { Vision datom Number.{ 0 1 1 } } «vision:datom:0.1.1.md» }
   { { Vision datom Number.{ 1 1 0 } } «vision:datom:1.1.0.md» }
   { { Vision datom-codec Number.{ 0 1 1 } } «vision:datom-codec:0.1.1.md» }
   { { Vision deployment Number.{ 0 1 0 } } «vision:deployment:0.1.0.md» }
@@ -62,12 +62,12 @@
   { { Vision energy-nexus Number.{ 1 1 0 } } «vision:energy-nexus:1.1.0.md» }
   { { Vision ethos Number.{ 0 1 0 } } «vision:ethos:0.1.0.md» }
   { { Vision ethos-imports Number.{ 0 1 1 } } «vision:ethos-imports:0.1.1.md» }
-  { { Vision ethos-layout Number.{ 0 1 1 } } «vision:ethos-layout:0.1.1.md» }
-  { { Vision ethos-nexus Number.{ 0 1 1 } } «vision:ethos-nexus:0.1.1.md» }
+  { { Vision ethos-layout Number.{ 0 1 2 } } «vision:ethos-layout:0.1.2.md» }
+  { { Vision ethos-nexus Number.{ 0 1 2 } } «vision:ethos-nexus:0.1.2.md» }
   { { Vision ethos-roots Number.{ 0 1 1 } } «vision:ethos-roots:0.1.1.md» }
-  { { Vision ethos-scope Number.{ 0 1 1 } } «vision:ethos-scope:0.1.1.md» }
+  { { Vision ethos-scope Number.{ 0 1 2 } } «vision:ethos-scope:0.1.2.md» }
   { { Vision ethos-traits Number.{ 0 1 1 } } «vision:ethos-traits:0.1.1.md» }
-  { { Vision ethos-types Number.{ 0 1 1 } } «vision:ethos-types:0.1.1.md» }
+  { { Vision ethos-types Number.{ 0 1 2 } } «vision:ethos-types:0.1.2.md» }
   { { Vision ethos-types Number.{ 1 1 0 } } «vision:ethos-types:1.1.0.md» }
   { { Vision faculty-design Number.{ 0 1 0 } } «vision:faculty-design:0.1.0.md» }
   { { Vision faculty-list Number.{ 0 1 1 } } «vision:faculty-list:0.1.1.md» }
@@ -155,7 +155,7 @@
   { { Knowledge communication-recovery Number.{ 0 1 0 } } «knowledge:communication-recovery:0.1.0.md» }
   { { Knowledge faculty-modules Number.{ 0 1 1 } } «knowledge:faculty-modules:0.1.1.md» }
   { { Knowledge flow-control Number.{ 0 1 1 } } «knowledge:flow-control:0.1.1.md» }
-  { { Knowledge flow-messaging Number.{ 0 1 1 } } «knowledge:flow-messaging:0.1.1.md» }
+  { { Knowledge flow-messaging Number.{ 0 1 2 } } «knowledge:flow-messaging:0.1.2.md» }
   { { Knowledge flow-message-replies Number.{ 0 1 2 } } «knowledge:flow-message-replies:0.1.2.md» }
   { { Knowledge flow-message-replies Number.{ 0 2 1 } } «knowledge:flow-message-replies:0.2.1.md» }
   { { Knowledge flow-recovery Number.{ 0 3 0 } } «knowledge:flow-recovery:0.3.0.md» }
@@ -163,7 +163,7 @@
   { { Intent representation Number.{ 0 8 0 } } «intent:representation:0.8.0.md» }
   { { Intent design-handover Number.{ 0 1 0 } } «intent:design-handover:0.1.0.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent:notion-and-concept:0.1.0.md» }
-  { { Vision ethos-syntax Number.{ 0 1 1 } } «vision:ethos-syntax:0.1.1.md» }
+  { { Vision ethos-syntax Number.{ 0 1 2 } } «vision:ethos-syntax:0.1.2.md» }
   { { Vision ethos-in-ethos Number.{ 0 1 0 } } «vision:ethos-in-ethos:0.1.0.md» }
   { { Vision datom-syntax Number.{ 0 1 0 } } «vision:datom-syntax:0.1.0.md» }
   { { Vision datom-syntax Number.{ 1 1 0 } } «vision:datom-syntax:1.1.0.md» }

@@ -75,7 +75,17 @@ Sized stands where a trait stands:
 ## Refused
 
 ```ethos
-Types
-[ LockId.Integer
-  Reply.[ LockId.LockId Pending ] ]
+[ Caller.{ ProcessId.Integer UserId.Integer }               ; local envelope and configuration types
+  Set.[ Threshold.Threshold                                 ; one configurable value per variant
+        Reminder.Reminder
+        RemoveReminder.Reminder
+```
+
+```ethos
+  Roles.{ Vector<RoleDefinition> }
+  RolesDocument.[ Roles.Roles ]
+```
+
+```datom
+Rejected.{ curriculum.ethos { 52 19 } Conceptual.{ [ 1 1 51 1 0 0 ] Payload.Roles } }
 ```

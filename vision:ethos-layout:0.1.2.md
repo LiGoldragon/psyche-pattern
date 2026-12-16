@@ -58,11 +58,6 @@ flowchart TB
 Read the same, and not canonical:
 
 ```ethos
-Types
-[ Name.String
-  Word.String
-  Import.{
-    Namespace.⟦ Word ⟧
-    ⟦ Name ⟧ }
-  Receiver.[ Shared Mutable Absent ] ]
+[ Structural_Error.{ Extent protos:Problem }
+  Error.[ Structural.Structural_Error  Conceptual.{ Vector<Integer> Problem } ]
 ```

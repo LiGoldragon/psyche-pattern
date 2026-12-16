@@ -8,25 +8,25 @@ Everything is a type, positioned.
 A newtype:
 
 ```ethos
-Types
-[ LockId.Integer ]
+Milliseconds.Integer
+```
+
+```ethos
+LevelInterval.Milliseconds
 ```
 
 ```datom
-42
+50
 ```
 
 A struct:
 
 ```ethos
-  InputLimits.{ RequestNodes ReaderNodes MaximumDepth }
-  RequestNodes.Integer
-  ReaderNodes.Integer
-  MaximumDepth.Integer
+  ConfigureCounters.{ LogicalDelivery.Integer QueueAttempt.Integer SendOutcome.Integer }
 ```
 
 ```datom
-{ 4096 4096 4096 }
+{ 1047 3 553 }
 ```
 
 An enum:
@@ -111,42 +111,52 @@ SyntaxError.[ library.ethos signal.ethos ]
 Or declares what it carries:
 
 ```ethos
-Types
-[ FilePath.String
-  GenerationFailure.[
-    SyntaxError.⟦ FilePath ⟧
-    Unwritable.{ FilePath String } ] ]
+  SendableRequest.[ Order.String
+                    Question.String
+                    Living.{ Context Verbatim }
+                    Result.{ RequestId String }
+                    Notice.String
+                    Task.AnswerableTask
+                    Done.{ RequestId String } ]
 ```
 
 ```datom
-Unwritable.{ library.ethos «the disk is full» }
+Done.{ h29k «/home/li/primary/flows/67d13f/l3f8-energy-baseline.md» }
 ```
 
 Refused, an enum of one variant:
 
 ```ethos
-Types
-[ Reply.[ Accepted ] ]
+  MotherBoard.[ Undefined ]
+```
+
+```datom
+Rejected.{ …/horizon.ethos { 73 15 } Conceptual.{ [ 1 3 47 1 ] LoneVariant.MotherBoard } }
 ```
 
 Refused, a head that only wraps a named type:
 
 ```ethos
-Types
-[ Said.{ Context.String Verbatim.String }
-  Living.Said ]
+  DatabaseMarker.{ CommitSequence StateDigest }
+  AdmissionMarker.DatabaseMarker
+```
+
+```datom
+Rejected.{ …/signal-lojix/ethos/signal.ethos { 68 19 } Conceptual.{ [ 1 3 44 1 ] Wrapper.{ AdmissionMarker DatabaseMarker } } }
 ```
 
 Wanted, the type used by its name:
 
 ```ethos
-Types
-[ Living.{ Context.String Verbatim.String }
-  Request.[ Living Order.String ] ]
+  ModelEffort.{ Model Effort }
+```
+
+```ethos
+  ConfigurationChange.[ ModelEffort
 ```
 
 ```datom
-Living.{ «context» «verbatim» }
+ModelEffort.{ Sol Sol.Medium }
 ```
 
 The code we design composes structs; a tuple appears only at a contact point that requires it, and in its one declared case, the newtype.
