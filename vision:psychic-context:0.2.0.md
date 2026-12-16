@@ -1,8 +1,21 @@
 ---
-module: vision:psychic-context:0.1.0
+module: vision:psychic-context:0.2.0
 role: Direction, Design
-description: The kinds of context psyche produces.
+description: The link between spirit and soma.
 ---
+
+```mermaid
+mindmap
+  root((psyche))
+    The living
+      wants
+      judgments
+      words
+    The world
+      factors
+      opportunities
+      limitations
+```
 
 ```mermaid
 mindmap
@@ -19,6 +32,10 @@ mindmap
       current
       single
       linked
+    Circumstance
+      fleeting
+      overabundant
+      surrounding
 ```
 
 ### Fact
@@ -84,4 +101,23 @@ mindmap
       active
       resting
       abandoned
+```
+
+### Circumstance
+
+```mermaid
+mindmap
+  root((Circumstance))
+    Dialogue
+      words
+      corrections
+      asides
+    History
+      problems
+      events
+      causes
+    Attempts
+      drafts
+      candidates
+      rejections
 ```
