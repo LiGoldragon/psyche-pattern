@@ -161,7 +161,6 @@
   { { Knowledge flow-recovery Number.{ 0 3 0 } } «knowledge:flow-recovery:0.3.0.md» }
   { { Knowledge message-delivery Number.{ 0 1 1 } } «knowledge:message-delivery:0.1.1.md» }
   { { Intent representation Number.{ 0 8 0 } } «intent:representation:0.8.0.md» }
-  { { Intent visualization Number.{ 0 1 0 } } «intent:visualization:0.1.0.md» }
   { { Intent design-handover Number.{ 0 1 0 } } «intent:design-handover:0.1.0.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent:notion-and-concept:0.1.0.md» }
   { { Vision ethos-syntax Number.{ 0 1 0 } } «vision:ethos-syntax:0.1.0.md» }
@@ -176,7 +175,6 @@
   { { Rationale single-minded-thread Number.{ 0 1 0 } } «rationale:single-minded-thread:0.1.0.md» }
   { { Vision rewind Number.{ 0 1 0 } } «vision:rewind:0.1.0.md» }
   { { Rationale rewind Number.{ 0 1 0 } } «rationale:rewind:0.1.0.md» }
-  { { Knowledge mermaid-kinds Number.{ 0 1 0 } } «knowledge:mermaid-kinds:0.1.0.md» }
   { { Vision media-center Number.{ 0 1 0 } } «vision:media-center:0.1.0.md» }
   { { Vision spiritual-context Number.{ 0 1 0 } } «vision:spiritual-context:0.1.0.md» }
   { { Vision psychic-context Number.{ 0 1 0 } } «vision:psychic-context:0.1.0.md» }
