@@ -92,7 +92,7 @@
   { { Vision horizon Number.{ 0 1 0 } } «vision:horizon:0.1.0.md» }
   { { Vision interpretation Number.{ 0 1 0 } } «vision:interpretation:0.1.0.md» }
   { { Vision ketu Number.{ 0 1 0 } } «vision:ketu:0.1.0.md» }
-  { { Vision listener Number.{ 2 1 0 } } «vision:listener:2.1.0.md» }
+  { { Vision listener Number.{ 2 2 0 } } «vision:listener:2.2.0.md» }
   { { Vision long-model-roles Number.{ 0 1 0 } } «vision:long-model-roles:0.1.0.md» }
   { { Vision long-nexus Number.{ 0 1 0 } } «vision:long-nexus:0.1.0.md» }
   { { Vision long-sema Number.{ 0 1 0 } } «vision:long-sema:0.1.0.md» }
