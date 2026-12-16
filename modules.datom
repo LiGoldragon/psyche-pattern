@@ -28,17 +28,17 @@
   { { Intent relaying-the-living Number.{ 0 1 0 } } «intent:relaying-the-living:0.1.0.md» }
   { { Rationale representation Number.{ 0 1 0 } } «rationale:representation:0.1.0.md» }
   { { Intent faculty Number.{ 0 1 0 } } «intent:faculty:0.1.0.md» }
-  { { Intent work Number.{ 0 1 0 } } «intent:work:0.1.0.md» }
+  { { Intent work Number.{ 0 1 1 } } «intent:work:0.1.1.md» }
   { { Vision account Number.{ 0 1 0 } } «vision:account:0.1.0.md» }
   { { Vision anatomy Number.{ 0 1 0 } } «vision:anatomy:0.1.0.md» }
-  { { Vision aspects Number.{ 0 1 0 } } «vision:aspects:0.1.0.md» }
-  { { Vision context-modules Number.{ 0 1 0 } } «vision:context-modules:0.1.0.md» }
-  { { Vision belief-nexus Number.{ 0 1 0 } } «vision:belief-nexus:0.1.0.md» }
+  { { Vision aspects Number.{ 0 1 1 } } «vision:aspects:0.1.1.md» }
+  { { Vision context-modules Number.{ 0 1 1 } } «vision:context-modules:0.1.1.md» }
+  { { Vision belief-nexus Number.{ 0 1 1 } } «vision:belief-nexus:0.1.1.md» }
   { { Vision book Number.{ 0 1 0 } } «vision:book:0.1.0.md» }
   { { Vision chart Number.{ 0 1 0 } } «vision:chart:0.1.0.md» }
   { { Vision mercury Number.{ 0 1 0 } } «vision:mercury:0.1.0.md» }
   { { Vision moon Number.{ 0 1 0 } } «vision:moon:0.1.0.md» }
-  { { Vision chronos Number.{ 0 1 0 } } «vision:chronos:0.1.0.md» }
+  { { Vision chronos Number.{ 0 1 1 } } «vision:chronos:0.1.1.md» }
   { { Vision claude-no-artifact Number.{ 0 1 0 } } «vision:claude-no-artifact:0.1.0.md» }
   { { Vision clojure Number.{ 0 1 0 } } «vision:clojure:0.1.0.md» }
   { { Vision code Number.{ 0 1 0 } } «vision:code:0.1.0.md» }
@@ -48,30 +48,30 @@
   { { Vision claude-tool-groups Number.{ 0 1 0 } } «vision:claude-tool-groups:0.1.0.md» }
   { { Vision codex-tool-groups Number.{ 0 1 0 } } «vision:codex-tool-groups:0.1.0.md» }
   { { Vision committing Number.{ 0 1 0 } } «vision:committing:0.1.0.md» }
-  { { Vision complex Number.{ 1 1 0 } } «vision:complex:1.1.0.md» }
-  { { Vision criomos Number.{ 0 1 0 } } «vision:criomos:0.1.0.md» }
-  { { Vision criomos-nexus-development Number.{ 0 1 0 } } «vision:criomos-nexus-development:0.1.0.md» }
-  { { Vision criomos-memory-ceiling Number.{ 0 1 0 } } «vision:criomos-memory-ceiling:0.1.0.md» }
-  { { Vision curriculum Number.{ 0 1 0 } } «vision:curriculum:0.1.0.md» }
+  { { Vision complex Number.{ 1 1 1 } } «vision:complex:1.1.1.md» }
+  { { Vision criomos Number.{ 0 1 1 } } «vision:criomos:0.1.1.md» }
+  { { Vision criomos-nexus-development Number.{ 0 1 1 } } «vision:criomos-nexus-development:0.1.1.md» }
+  { { Vision criomos-memory-ceiling Number.{ 0 1 1 } } «vision:criomos-memory-ceiling:0.1.1.md» }
+  { { Vision curriculum Number.{ 0 1 1 } } «vision:curriculum:0.1.1.md» }
   { { Vision crystallization Number.{ 0 1 0 } } «vision:crystallization:0.1.0.md» }
   { { Vision datom Number.{ 0 1 0 } } «vision:datom:0.1.0.md» }
   { { Vision datom Number.{ 1 1 0 } } «vision:datom:1.1.0.md» }
-  { { Vision datom-codec Number.{ 0 1 0 } } «vision:datom-codec:0.1.0.md» }
+  { { Vision datom-codec Number.{ 0 1 1 } } «vision:datom-codec:0.1.1.md» }
   { { Vision deployment Number.{ 0 1 0 } } «vision:deployment:0.1.0.md» }
-  { { Vision energy-management Number.{ 0 1 0 } } «vision:energy-management:0.1.0.md» }
+  { { Vision energy-management Number.{ 0 1 1 } } «vision:energy-management:0.1.1.md» }
   { { Vision energy-nexus Number.{ 1 1 0 } } «vision:energy-nexus:1.1.0.md» }
   { { Vision ethos Number.{ 0 1 0 } } «vision:ethos:0.1.0.md» }
-  { { Vision ethos-imports Number.{ 0 1 0 } } «vision:ethos-imports:0.1.0.md» }
-  { { Vision ethos-layout Number.{ 0 1 0 } } «vision:ethos-layout:0.1.0.md» }
-  { { Vision ethos-nexus Number.{ 0 1 0 } } «vision:ethos-nexus:0.1.0.md» }
-  { { Vision ethos-roots Number.{ 0 1 0 } } «vision:ethos-roots:0.1.0.md» }
-  { { Vision ethos-scope Number.{ 0 1 0 } } «vision:ethos-scope:0.1.0.md» }
-  { { Vision ethos-traits Number.{ 0 1 0 } } «vision:ethos-traits:0.1.0.md» }
-  { { Vision ethos-types Number.{ 0 1 0 } } «vision:ethos-types:0.1.0.md» }
+  { { Vision ethos-imports Number.{ 0 1 1 } } «vision:ethos-imports:0.1.1.md» }
+  { { Vision ethos-layout Number.{ 0 1 1 } } «vision:ethos-layout:0.1.1.md» }
+  { { Vision ethos-nexus Number.{ 0 1 1 } } «vision:ethos-nexus:0.1.1.md» }
+  { { Vision ethos-roots Number.{ 0 1 1 } } «vision:ethos-roots:0.1.1.md» }
+  { { Vision ethos-scope Number.{ 0 1 1 } } «vision:ethos-scope:0.1.1.md» }
+  { { Vision ethos-traits Number.{ 0 1 1 } } «vision:ethos-traits:0.1.1.md» }
+  { { Vision ethos-types Number.{ 0 1 1 } } «vision:ethos-types:0.1.1.md» }
   { { Vision ethos-types Number.{ 1 1 0 } } «vision:ethos-types:1.1.0.md» }
   { { Vision faculty-design Number.{ 0 1 0 } } «vision:faculty-design:0.1.0.md» }
   { { Vision faculty-list Number.{ 0 1 1 } } «vision:faculty-list:0.1.1.md» }
-  { { Vision faculty-name Number.{ 0 1 1 } } «vision:faculty-name:0.1.1.md» }
+  { { Vision faculty-name Number.{ 0 1 2 } } «vision:faculty-name:0.1.2.md» }
   { { Vision far-flow-nexus Number.{ 0 1 0 } } «vision:far-flow-nexus:0.1.0.md» }
   { { Vision far-sema Number.{ 0 1 0 } } «vision:far-sema:0.1.0.md» }
   { { Vision far-versioning Number.{ 0 1 0 } } «vision:far-versioning:0.1.0.md» }
@@ -80,14 +80,14 @@
   { { Vision field-handover Number.{ 0 1 0 } } «vision:field-handover:0.1.0.md» }
   { { Vision field-nexus Number.{ 0 1 0 } } «vision:field-nexus:0.1.0.md» }
   { { Vision flow-mcp Number.{ 0 1 0 } } «vision:flow-mcp:0.1.0.md» }
-  { { Vision flow-nexus Number.{ 0 2 0 } } «vision:flow-nexus:0.2.0.md» }
-  { { Vision flow-nexus-messaging Number.{ 0 1 0 } } «vision:flow-nexus-messaging:0.1.0.md» }
-  { { Vision flow-nexus-upgrade Number.{ 0 1 0 } } «vision:flow-nexus-upgrade:0.1.0.md» }
-  { { Vision flow-socket-link Number.{ 0 1 0 } } «vision:flow-socket-link:0.1.0.md» }
-  { { Vision git-server Number.{ 0 1 0 } } «vision:git-server:0.1.0.md» }
+  { { Vision flow-nexus Number.{ 0 2 1 } } «vision:flow-nexus:0.2.1.md» }
+  { { Vision flow-nexus-messaging Number.{ 0 1 1 } } «vision:flow-nexus-messaging:0.1.1.md» }
+  { { Vision flow-nexus-upgrade Number.{ 0 1 1 } } «vision:flow-nexus-upgrade:0.1.1.md» }
+  { { Vision flow-socket-link Number.{ 0 1 1 } } «vision:flow-socket-link:0.1.1.md» }
+  { { Vision git-server Number.{ 0 1 1 } } «vision:git-server:0.1.1.md» }
   { { Vision jupiter Number.{ 0 1 0 } } «vision:jupiter:0.1.0.md» }
-  { { Vision harness-nexus Number.{ 0 1 0 } } «vision:harness-nexus:0.1.0.md» }
-  { { Vision capsule-nexus Number.{ 0 1 0 } } «vision:capsule-nexus:0.1.0.md» }
+  { { Vision harness-nexus Number.{ 0 1 1 } } «vision:harness-nexus:0.1.1.md» }
+  { { Vision capsule-nexus Number.{ 0 1 1 } } «vision:capsule-nexus:0.1.1.md» }
   { { Vision high-level-view Number.{ 0 1 0 } } «vision:high-level-view:0.1.0.md» }
   { { Vision horizon Number.{ 0 1 0 } } «vision:horizon:0.1.0.md» }
   { { Vision interpretation Number.{ 0 1 0 } } «vision:interpretation:0.1.0.md» }
@@ -98,26 +98,26 @@
   { { Vision long-sema Number.{ 0 1 0 } } «vision:long-sema:0.1.0.md» }
   { { Vision loom Number.{ 0 1 0 } } «vision:loom:0.1.0.md» }
   { { Vision mars Number.{ 0 1 0 } } «vision:mars:0.1.0.md» }
-  { { Vision matrix Number.{ 0 1 0 } } «vision:matrix:0.1.0.md» }
+  { { Vision matrix Number.{ 0 1 1 } } «vision:matrix:0.1.1.md» }
   { { Vision mind-aspect Number.{ 0 1 0 } } «vision:mind-aspect:0.1.0.md» }
   { { Vision mind-handover Number.{ 0 1 0 } } «vision:mind-handover:0.1.0.md» }
   { { Vision mind-nexus Number.{ 0 1 0 } } «vision:mind-nexus:0.1.0.md» }
   { { Vision model-modules Number.{ 0 1 0 } } «vision:model-modules:0.1.0.md» }
   { { Vision model-roles Number.{ 0 1 0 } } «vision:model-roles:0.1.0.md» }
-  { { Vision module-version Number.{ 0 1 0 } } «vision:module-version:0.1.0.md» }
+  { { Vision module-version Number.{ 0 1 1 } } «vision:module-version:0.1.1.md» }
   { { Vision module-rationale Number.{ 0 1 0 } } «vision:module-rationale:0.1.0.md» }
-  { { Vision nexus Number.{ 0 1 0 } } «vision:nexus:0.1.0.md» }
+  { { Vision nexus Number.{ 0 1 1 } } «vision:nexus:0.1.1.md» }
   { { Vision nexus Number.{ 1 1 0 } } «vision:nexus:1.1.0.md» }
   { { Vision nexus-coding Number.{ 0 1 0 } } «vision:nexus-coding:0.1.0.md» }
   { { Vision organic-runtime Number.{ 0 1 0 } } «vision:organic-runtime:0.1.0.md» }
   { { Vision organic-runtime-introspective-build Number.{ 0 1 0 } } «vision:organic-runtime-introspective-build:0.1.0.md» }
   { { Vision nix-builds Number.{ 0 1 0 } } «vision:nix-builds:0.1.0.md» }
   { { Vision open-enum Number.{ 0 1 0 } } «vision:open-enum:0.1.0.md» }
-  { { Vision orchestrate Number.{ 0 1 0 } } «vision:orchestrate:0.1.0.md» }
+  { { Vision orchestrate Number.{ 0 1 1 } } «vision:orchestrate:0.1.1.md» }
   { { Vision page-builder Number.{ 0 1 0 } } «vision:page-builder:0.1.0.md» }
   { { Vision persona Number.{ 0 1 0 } } «vision:persona:0.1.0.md» }
   { { Vision presentation Number.{ 0 1 0 } } «vision:presentation:0.1.0.md» }
-  { { Vision protos Number.{ 0 1 0 } } «vision:protos:0.1.0.md» }
+  { { Vision protos Number.{ 0 1 1 } } «vision:protos:0.1.1.md» }
   { { Vision protos-languages Number.{ 0 1 0 } } «vision:protos-languages:0.1.0.md» }
   { { Vision protos-nexus Number.{ 0 1 0 } } «vision:protos-nexus:0.1.0.md» }
   { { Vision protos-style Number.{ 0 1 0 } } «vision:protos-style:0.1.0.md» }
@@ -133,9 +133,9 @@
   { { Vision saturn Number.{ 0 1 0 } } «vision:saturn:0.1.0.md» }
   { { Vision sanskrit Number.{ 0 1 0 } } «vision:sanskrit:0.1.0.md» }
   { { Vision sema Number.{ 1 1 0 } } «vision:sema:1.1.0.md» }
-  { { Vision short-sema Number.{ 0 1 0 } } «vision:short-sema:0.1.0.md» }
-  { { Vision signal Number.{ 0 1 0 } } «vision:signal:0.1.0.md» }
-  { { Vision subflows Number.{ 0 1 0 } } «vision:subflows:0.1.0.md» }
+  { { Vision short-sema Number.{ 0 1 1 } } «vision:short-sema:0.1.1.md» }
+  { { Vision signal Number.{ 0 1 1 } } «vision:signal:0.1.1.md» }
+  { { Vision subflows Number.{ 0 1 1 } } «vision:subflows:0.1.1.md» }
   { { Vision symbols Number.{ 0 1 0 } } «vision:symbols:0.1.0.md» }
   { { Vision venus Number.{ 0 1 0 } } «vision:venus:0.1.0.md» }
   { { Vision sun Number.{ 0 1 0 } } «vision:sun:0.1.0.md» }
@@ -144,11 +144,11 @@
   { { Vision thread-management Number.{ 0 1 0 } } «vision:thread-management:0.1.0.md» }
   { { Vision thread-management Number.{ 0 2 0 } } «vision:thread-management:0.2.0.md» }
   { { Vision thread-management-rationale Number.{ 0 1 0 } } «vision:thread-management-rationale:0.1.0.md» }
-  { { Vision tool-groups Number.{ 0 1 0 } } «vision:tool-groups:0.1.0.md» }
-  { { Vision unison Number.{ 0 1 0 } } «vision:unison:0.1.0.md» }
-  { { Vision user-capabilities Number.{ 0 1 0 } } «vision:user-capabilities:0.1.0.md» }
-  { { Vision versioning Number.{ 0 1 0 } } «vision:versioning:0.1.0.md» }
-  { { Vision visualization Number.{ 0 1 0 } } «vision:visualization:0.1.0.md» }
+  { { Vision tool-groups Number.{ 0 1 1 } } «vision:tool-groups:0.1.1.md» }
+  { { Vision unison Number.{ 0 1 1 } } «vision:unison:0.1.1.md» }
+  { { Vision user-capabilities Number.{ 0 1 1 } } «vision:user-capabilities:0.1.1.md» }
+  { { Vision versioning Number.{ 0 1 1 } } «vision:versioning:0.1.1.md» }
+  { { Vision visualization Number.{ 0 1 1 } } «vision:visualization:0.1.1.md» }
   { { Vision weaving Number.{ 0 1 0 } } «vision:weaving:0.1.0.md» }
   { { Vision x11 Number.{ 0 1 0 } } «vision:x11:0.1.0.md» }
   { { Knowledge active-projects Number.{ 0 1 0 } } «knowledge:active-projects:0.1.0.md» }
@@ -156,24 +156,24 @@
   { { Knowledge faculty-modules Number.{ 0 1 1 } } «knowledge:faculty-modules:0.1.1.md» }
   { { Knowledge flow-control Number.{ 0 1 1 } } «knowledge:flow-control:0.1.1.md» }
   { { Knowledge flow-messaging Number.{ 0 1 1 } } «knowledge:flow-messaging:0.1.1.md» }
-  { { Knowledge flow-message-replies Number.{ 0 1 1 } } «knowledge:flow-message-replies:0.1.1.md» }
-  { { Knowledge flow-message-replies Number.{ 0 2 0 } } «knowledge:flow-message-replies:0.2.0.md» }
+  { { Knowledge flow-message-replies Number.{ 0 1 2 } } «knowledge:flow-message-replies:0.1.2.md» }
+  { { Knowledge flow-message-replies Number.{ 0 2 1 } } «knowledge:flow-message-replies:0.2.1.md» }
   { { Knowledge flow-recovery Number.{ 0 3 0 } } «knowledge:flow-recovery:0.3.0.md» }
   { { Knowledge message-delivery Number.{ 0 1 1 } } «knowledge:message-delivery:0.1.1.md» }
   { { Intent representation Number.{ 0 8 0 } } «intent:representation:0.8.0.md» }
   { { Intent design-handover Number.{ 0 1 0 } } «intent:design-handover:0.1.0.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent:notion-and-concept:0.1.0.md» }
-  { { Vision ethos-syntax Number.{ 0 1 0 } } «vision:ethos-syntax:0.1.0.md» }
+  { { Vision ethos-syntax Number.{ 0 1 1 } } «vision:ethos-syntax:0.1.1.md» }
   { { Vision ethos-in-ethos Number.{ 0 1 0 } } «vision:ethos-in-ethos:0.1.0.md» }
   { { Vision datom-syntax Number.{ 0 1 0 } } «vision:datom-syntax:0.1.0.md» }
   { { Vision datom-syntax Number.{ 1 1 0 } } «vision:datom-syntax:1.1.0.md» }
-  { { Vision organism Number.{ 0 1 0 } } «vision:organism:0.1.0.md» }
+  { { Vision organism Number.{ 0 1 1 } } «vision:organism:0.1.1.md» }
   { { Vision claude-thread Number.{ 0 1 0 } } «vision:claude-thread:0.1.0.md» }
   { { Vision criome Number.{ 0 1 0 } } «vision:criome:0.1.0.md» }
   { { Vision knowledge-patterns Number.{ 0 1 0 } } «vision:knowledge-patterns:0.1.0.md» }
   { { Vision single-minded-thread Number.{ 0 1 0 } } «vision:single-minded-thread:0.1.0.md» }
   { { Rationale single-minded-thread Number.{ 0 1 0 } } «rationale:single-minded-thread:0.1.0.md» }
-  { { Vision rewind Number.{ 0 1 0 } } «vision:rewind:0.1.0.md» }
+  { { Vision rewind Number.{ 0 1 1 } } «vision:rewind:0.1.1.md» }
   { { Rationale rewind Number.{ 0 1 0 } } «rationale:rewind:0.1.0.md» }
   { { Vision media-center Number.{ 0 1 0 } } «vision:media-center:0.1.0.md» }
   { { Vision spiritual-context Number.{ 0 1 0 } } «vision:spiritual-context:0.1.0.md» }
