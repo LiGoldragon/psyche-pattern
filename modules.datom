@@ -161,7 +161,7 @@
   { { Knowledge flow-recovery Number.{ 0 3 0 } } «knowledge:flow-recovery:0.3.0.md» }
   { { Knowledge message-delivery Number.{ 0 1 1 } } «knowledge:message-delivery:0.1.1.md» }
   { { Intent representation Number.{ 0 8 0 } } «intent:representation:0.8.0.md» }
-  { { Intent design-handover Number.{ 0 1 0 } } «intent:design-handover:0.1.0.md» }
+  { { Intent design-handover Number.{ 0 4 0 } } «intent:design-handover:0.4.0.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent:notion-and-concept:0.1.0.md» }
   { { Vision ethos-syntax Number.{ 0 1 2 } } «vision:ethos-syntax:0.1.2.md» }
   { { Vision ethos-in-ethos Number.{ 0 1 0 } } «vision:ethos-in-ethos:0.1.0.md» }
