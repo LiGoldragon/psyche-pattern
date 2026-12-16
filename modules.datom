@@ -11,7 +11,7 @@
   { { Intent assistance-use Number.{ 0 1 0 } } «intent:assistance-use:0.1.0.md» }
   { { Intent committer-use Number.{ 0 1 0 } } «intent:committer-use:0.1.0.md» }
   { { Intent gathering-use Number.{ 0 1 0 } } «intent:gathering-use:0.1.0.md» }
-  { { Intent distillation Number.{ 0 1 0 } } «intent:distillation:0.1.0.md» }
+  { { Intent distillation Number.{ 0 2 0 } } «intent:distillation:0.2.0.md» }
   { { Intent direction Number.{ 1 1 0 } } «intent:direction:1.1.0.md» }
   { { Intent direction-system Number.{ 0 1 0 } } «intent:direction-system:0.1.0.md» }
   { { Intent direction-design Number.{ 0 1 1 } } «intent:direction-design:0.1.1.md» }

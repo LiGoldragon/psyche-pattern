@@ -1,5 +1,5 @@
 ---
-module: intent:distillation:0
+module: intent:distillation:0.2.0
 role: Direction
 ---
 
@@ -10,8 +10,4 @@ flowchart TB
     n -- "another module that already stands holds the same thing" --> o["that faculty removes it from that other module"]
     r -- "then" --> c["makes sure the threads that should load it do"]
     w -- "then" --> a["assigns it to the threads that should load it"]
-    c -- "then" --> x["goes back to the file"]
-    a -- "then" --> x
-    x -- "the notice named no part" --> f["deletes it"]
-    x -- "the notice named a part" --> p["deletes that part, and the rest stays"]
 ```
