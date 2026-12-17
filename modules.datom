@@ -189,4 +189,5 @@
   { { Intent path Number.{ 0 1 0 } } «intent/path/0.1.0.md» }
   { { Intent chat Number.{ 0 1 0 } } «intent/chat/0.1.0.md» }
   { { Rationale chat-rationale Number.{ 0 1 0 } } «rationale/chat-rationale/0.1.0.md» }
-  { { Intent context-integration Number.{ 0 1 0 } } «intent/context-integration/0.1.0.md» } ]
+  { { Intent context-integration Number.{ 0 1 0 } } «intent/context-integration/0.1.0.md» }
+  { { Intent master-spirit Number.{ 0 1 0 } } «intent/master-spirit/0.1.0.md» } ]
