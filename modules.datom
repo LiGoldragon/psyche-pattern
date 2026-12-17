@@ -16,6 +16,7 @@
   { { Intent direction Number.{ 1 1 0 } } «intent:direction:1.1.0.md» }
   { { Intent direction-system Number.{ 0 1 0 } } «intent:direction-system:0.1.0.md» }
   { { Intent direction-design Number.{ 0 1 1 } } «intent:direction-design:0.1.1.md» }
+  { { Intent direction-design Number.{ 0 2 2 } } «intent/direction-design/0.2.2.md» }
   { { Intent gathering Number.{ 0 1 0 } } «intent:gathering:0.1.0.md» }
   { { Intent heartbeat Number.{ 0 1 0 } } «intent:heartbeat:0.1.0.md» }
   { { Intent implementer Number.{ 0 1 0 } } «intent:implementer:0.1.0.md» }
