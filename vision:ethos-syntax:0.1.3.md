@@ -3,20 +3,39 @@ description: What is written in each kind of file.
 visibility: skill
 ---
 
-A field is its type, with no field name and no keyword:
+### A field
+
+```mermaid
+flowchart LR
+    f["a field"] -- "is" --> t["its type"]
+    f -. "no" .-> n["field name"]
+    f -. "no" .-> k["keyword"]
+```
 
 ```ethos
 Types
 [ Lock.{ LockId.Integer LockName.String } ]
 ```
 
-The position says which is which:
+### Position
 
-```datom sketch
-{ 4096 4096 4096 }
+```mermaid
+flowchart LR
+    a["42"] -- "first" --> b["LockId"]
+    c["build"] -- "second" --> d["LockName"]
 ```
 
-Each declared once and used by name:
+```datom sketch
+{ 42 build }
+```
+
+### Declared once
+
+```mermaid
+flowchart LR
+    t["a type"] -- "declared" --> o["once"]
+    t -- "used" --> n["by name"]
+```
 
 ```ethos
 Types
@@ -25,9 +44,7 @@ Types
   Lock.{ LockId LockName } ]
 ```
 
-
-
-A Signal:
+### A Signal
 
 ```ethos
 Signal
@@ -54,7 +71,13 @@ Signal
   Lock.{ LockId LockName FlowId ⟦LockPath⟧ LockReason } ]
 ```
 
-## A variant named as a type carries that type
+### A variant named as a type
+
+```mermaid
+flowchart LR
+    v["a variant named as a type"] -- "written bare" --> c["carries that type"]
+    v -- "a dot, then its own name" --> r["refused"]
+```
 
 ```ethos
 Types
@@ -69,7 +92,7 @@ Lock.{ 42 build }
 Free
 ```
 
-## Refused
+### Refused
 
 ```ethos
   Roles.{ Vector<RoleDefinition> }
