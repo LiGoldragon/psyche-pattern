@@ -178,7 +178,7 @@
   { { Vision media-center Number.{ 0 1 0 } } «vision:media-center:0.1.0.md» }
   { { Vision spiritual-context Number.{ 0 1 0 } } «vision:spiritual-context:0.1.0.md» }
   { { Vision psychic-context Number.{ 0 2 0 } } «vision:psychic-context:0.2.0.md» }
-  { { Intent context-kinds Number.{ 0 1 0 } } «intent/context-kinds/0.1.0.md» }
+  { { Intent context-kinds Number.{ 1 0 0 } } «intent/context-kinds/1.0.0.md» }
   { { Vision somatic-context Number.{ 0 1 0 } } «vision:somatic-context:0.1.0.md» }
   { { Notion listener Number.{ 2 2 0 } } «notion:listener:2.2.0.md» }
   { { Vision exchange Number.{ 0 1 0 } } «vision:exchange:0.1.0.md» }

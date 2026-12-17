@@ -2,7 +2,7 @@
 module: intent:design-handover:0.4.1
 role: Design
 description: An index of each file still relevant and still to land, under its context kind.
-dependencies: [intent:context-kinds:0]
+dependencies: [intent:context-kinds:1]
 ---
 
 ```ethos sketch
