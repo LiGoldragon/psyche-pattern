@@ -181,4 +181,5 @@
   { { Intent context-kinds Number.{ 0 1 0 } } «intent/context-kinds/0.1.0.md» }
   { { Vision somatic-context Number.{ 0 1 0 } } «vision:somatic-context:0.1.0.md» }
   { { Notion listener Number.{ 2 2 0 } } «notion:listener:2.2.0.md» }
-  { { Vision exchange Number.{ 0 1 0 } } «vision:exchange:0.1.0.md» } ]
+  { { Vision exchange Number.{ 0 1 0 } } «vision:exchange:0.1.0.md» }
+  { { Intent path Number.{ 0 1 0 } } «intent/path/0.1.0.md» } ]
