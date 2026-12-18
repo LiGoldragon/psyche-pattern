@@ -199,4 +199,15 @@
   { { Intent context-integration Number.{ 0 1 0 } } «intent/context-integration/0.1.0.md» }
   { { Intent master-spirit Number.{ 0 1 0 } } «intent/master-spirit/0.1.0.md» }
   { { Intent relaying-the-master Number.{ 0 1 0 } } «intent/relaying-the-master/0.1.0.md» }
+  { { Intent design-conduct Number.{ 2 4 0 } } «intent/design-conduct/2.4.0.md» }
+  { { Intent exchange-conduct Number.{ 0 3 0 } } «intent/exchange-conduct/0.3.0.md» }
+  { { Intent gathering-conduct Number.{ 0 1 0 } } «intent/gathering-conduct/0.1.0.md» }
+  { { Intent direction-conduct Number.{ 1 1 0 } } «intent/direction-conduct/1.1.0.md» }
+  { { Intent committer-conduct Number.{ 0 1 0 } } «intent/committer-conduct/0.1.0.md» }
+  { { Intent coordination-conduct Number.{ 0 1 0 } } «intent/coordination-conduct/0.1.0.md» }
+  { { Intent heartbeat-conduct Number.{ 0 1 0 } } «intent/heartbeat-conduct/0.1.0.md» }
+  { { Intent implementer-conduct Number.{ 0 1 0 } } «intent/implementer-conduct/0.1.0.md» }
+  { { Intent direction-system Number.{ 0 1 1 } } «intent/direction-system/0.1.1.md» }
+  { { Intent direction-design Number.{ 0 2 3 } } «intent/direction-design/0.2.3.md» }
+  { { Knowledge faculty-modules Number.{ 0 1 2 } } «knowledge/faculty-modules/0.1.2.md» }
   { { Intent exchange Number.{ 0 3 0 } } «intent/exchange/0.3.0.md» } ]
