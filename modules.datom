@@ -107,6 +107,7 @@
   { { Vision model-modules Number.{ 0 1 0 } } «vision:model-modules:0.1.0.md» }
   { { Vision model-roles Number.{ 0 1 0 } } «vision:model-roles:0.1.0.md» }
   { { Vision module-version Number.{ 0 1 1 } } «vision:module-version:0.1.1.md» }
+  { { Vision module-version Number.{ 0 1 2 } } «vision/module-version/0.1.2.md» }
   { { Vision module-rationale Number.{ 0 1 0 } } «vision:module-rationale:0.1.0.md» }
   { { Vision nexus Number.{ 0 1 1 } } «vision:nexus:0.1.1.md» }
   { { Vision nexus Number.{ 1 2 0 } } «vision:nexus:1.2.0.md» }
