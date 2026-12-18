@@ -197,4 +197,5 @@
   { { Intent context-integration Number.{ 0 1 0 } } «intent/context-integration/0.1.0.md» }
   { { Intent master-spirit Number.{ 0 1 0 } } «intent/master-spirit/0.1.0.md» }
   { { Intent relaying-the-master Number.{ 0 1 0 } } «intent/relaying-the-master/0.1.0.md» }
-  { { Intent exchange Number.{ 0 3 0 } } «intent/exchange/0.3.0.md» } ]
+  { { Intent exchange Number.{ 0 3 0 } } «intent/exchange/0.3.0.md» }
+  { { Vision flow-nexus-switch Number.{ 0 1 0 } } «vision/flow-nexus-switch/0.1.0.md» } ]
