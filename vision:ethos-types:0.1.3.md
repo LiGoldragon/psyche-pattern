@@ -159,7 +159,7 @@ SyntaxError.[ library.ethos signal.ethos ]
 ```
 
 ```datom
-Done.{ h29k «/home/li/primary/flows/67d13f/l3f8-energy-baseline.md» }
+Done.{ h29k /home/li/primary/flows/67d13f/l3f8-energy-baseline.md }
 ```
 
 ### Refused

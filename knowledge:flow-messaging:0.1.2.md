@@ -21,7 +21,7 @@ Current.Awake.67d13f
 ```
 
 ```datom
-Send.{ { Direction System } Notice.«/home/li/primary/flows/376566/wf53-streaming-transcription.md» }
+Send.{ { Direction System } Notice./home/li/primary/flows/376566/wf53-streaming-transcription.md }
 SendAccepted.{ 64ap 37829 Queued }
 ```
 
@@ -42,7 +42,7 @@ Send.{ { Direction System } Result.{ zs4k «No living instruction holding wf53 w
 
 ```datom
 Task.{ { Direction System } rkhw 30 «l3f8 follow-up: the value before Sonnet's command is what matters, since the unconfigured default is 100 and no authored configuration selects a baseline. Look for it without running any meta command: the energy-nexus user unit's journal for earlier Configure requests, any snapshot or backup of /home/li/.local/state/nexus/main/energy.rkyv from before today, and when Sonnet's command ran. Add what you find to the same file and answer Done with its path.» }
-Send.{ { Direction System } Done.{ rkhw «/home/li/primary/flows/67d13f/l3f8-energy-baseline.md» } }
+Send.{ { Direction System } Done.{ rkhw /home/li/primary/flows/67d13f/l3f8-energy-baseline.md } }
 ```
 
 ```datom
