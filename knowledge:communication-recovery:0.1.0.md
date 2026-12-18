@@ -1,7 +1,7 @@
 ---
 description: After a reboot or a crash, Communication's held intake is read, and resumed or settled.
 dependencies: [knowledge:secrets:0]
-visibility: skill
+visibility: legacy-harness
 ---
 
 ## The intake

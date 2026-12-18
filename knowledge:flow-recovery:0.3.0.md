@@ -1,7 +1,7 @@
 ---
 description: After a reboot or a crash, bring back the Flow Nexus and return each recovered thread to its own native session and FlowId.
 dependencies: [knowledge:flow-messaging:0, knowledge:flow-control:0, knowledge:flow-message-replies:0, knowledge:communication-recovery:0]
-visibility: skill
+visibility: legacy-harness
 ---
 
 ## The order
