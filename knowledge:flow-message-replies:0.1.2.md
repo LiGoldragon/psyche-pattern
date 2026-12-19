@@ -1,6 +1,6 @@
 ---
 description: A Send answers with something other than Sent, a Readdress is refused, or the Flow Nexus cannot deliver a message.
-visibility: skill
+visibility: legacy-harness
 ---
 
 ## The replies

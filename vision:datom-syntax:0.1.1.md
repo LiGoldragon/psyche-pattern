@@ -1,7 +1,7 @@
 ---
 description: How a datom is written: data typed by its position, with no names in the text.
 dependencies: [vision:ethos-syntax:0]
-visibility: skill
+visibility: legacy-harness
 ---
 
 ```mermaid

@@ -1,6 +1,6 @@
 ---
 description: What is written in each kind of file.
-visibility: skill
+visibility: legacy-harness
 ---
 
 ### A field

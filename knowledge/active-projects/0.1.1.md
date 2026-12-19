@@ -1,6 +1,6 @@
 ---
 description: Which repositories are active: the ones worked on and run now, where effort on build, tests and upkeep is spent; every other repository is left as it is.
-visibility: skill
+visibility: legacy-harness
 ---
 
 The active repositories, under github.com/LiGoldragon:

@@ -1,6 +1,6 @@
 ---
 description: Send a message to a thread.
-visibility: skill
+visibility: legacy-harness
 ---
 
 A request goes to the `flow` command or the Flow MCP tool; the Datom is the same either way.
