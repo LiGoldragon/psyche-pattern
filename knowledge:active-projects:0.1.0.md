@@ -21,7 +21,7 @@ The active repositories, under github.com/LiGoldragon:
 - book-nexus, with signal-book-nexus and meta-signal-book-nexus: the book tools
 - codex-harness-nexus, with signal-codex-harness-nexus and meta-signal-codex-harness-nexus, and harness-nexus-library, the types the Harness Nexuses and the Flow Nexus share: the Codex Harness Nexus
 - claude-harness-nexus: the Claude Harness Nexus
-- message-nexus, with message-nexus-tests, both on the branch notion-message: the Message Nexus
+- message-nexus, with signal-message-nexus, its contract holding the message and loom crates, and message-nexus-tests; message-nexus and message-nexus-tests are on the branch notion-message: the Message Nexus
 - communication-nexus, with signal-communication-nexus and meta-signal-communication-nexus: the Communication Nexus, by which the machine reaches the living over Matrix
 - the test repository of each Nexus above, named <nexus>-tests: its tests
 - translator: the translator capsule-nexus and belief-nexus run
