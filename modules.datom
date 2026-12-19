@@ -216,4 +216,5 @@
   { { Intent direction-system Number.{ 0 1 1 } } «intent/direction-system/0.1.1.md» }
   { { Intent direction-design Number.{ 0 2 3 } } «intent/direction-design/0.2.3.md» }
   { { Knowledge faculty-modules Number.{ 0 1 2 } } «knowledge/faculty-modules/0.1.2.md» }
-  { { Intent exchange Number.{ 0 3 0 } } «intent/exchange/0.3.0.md» } ]
+  { { Intent exchange Number.{ 0 3 0 } } «intent/exchange/0.3.0.md» }
+  { { Knowledge active-projects Number.{ 0 1 1 } } «knowledge/active-projects/0.1.1.md» } ]
