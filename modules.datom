@@ -23,7 +23,7 @@
   { { Intent implementer Number.{ 0 1 0 } } «intent/implementer/0.1.0.md» }
   { { Intent implementing-the-vision Number.{ 0 1 0 } } «intent/implementing-the-vision/0.1.0.md» }
   { { Intent living Number.{ 0 1 0 } } «intent/living/0.1.0.md» }
-  { { Intent module-versioning Number.{ 0 1 0 } } «intent/module-versioning/0.1.0.md» }
+  { { Intent module-versioning Number.{ 0 4 0 } } «intent/module-versioning/0.4.0.md» }
   { { Intent narration Number.{ 0 1 0 } } «intent/narration/0.1.0.md» }
   { { Intent psyche Number.{ 0 1 0 } } «intent/psyche/0.1.0.md» }
   { { Intent psyche-purification Number.{ 0 1 0 } } «intent/psyche-purification/0.1.0.md» }
