@@ -217,4 +217,5 @@
   { { Knowledge faculty-modules Number.{ 0 1 2 } } «knowledge/faculty-modules/0.1.2.md» }
   { { Intent exchange Number.{ 0 3 0 } } «intent/exchange/0.3.0.md» }
   { { Knowledge active-projects Number.{ 0 1 1 } } «knowledge/active-projects/0.1.1.md» }
-  { { Rationale nexus-simplicity-rationale Number.{ 0 1 0 } } «rationale/nexus-simplicity-rationale/0.1.0.md» } ]
+  { { Rationale nexus-simplicity-rationale Number.{ 0 1 0 } } «rationale/nexus-simplicity-rationale/0.1.0.md» }
+  { { Skill kinds-by-example Number.{ 0 1 0 } } «skill/kinds-by-example/0.1.0.md» } ]
