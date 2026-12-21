@@ -152,7 +152,7 @@
   { { Vision thread-management-rationale Number.{ 0 1 0 } } «vision/thread-management-rationale/0.1.0.md» }
   { { Vision tool-groups Number.{ 0 1 1 } } «vision/tool-groups/0.1.1.md» }
   { { Vision unison Number.{ 0 1 1 } } «vision/unison/0.1.1.md» }
-  { { Vision user-capabilities Number.{ 0 1 1 } } «vision/user-capabilities/0.1.1.md» }
+  { { Vision user-capabilities Number.{ 0 4 0 } } «vision/user-capabilities/0.4.0.md» }
   { { Vision versioning Number.{ 0 1 1 } } «vision/versioning/0.1.1.md» }
   { { Vision visualization Number.{ 0 1 1 } } «vision/visualization/0.1.1.md» }
   { { Vision weaving Number.{ 0 1 0 } } «vision/weaving/0.1.0.md» }
