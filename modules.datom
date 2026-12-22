@@ -185,6 +185,7 @@
   { { Vision rewind Number.{ 0 1 1 } } «vision/rewind/0.1.1.md» }
   { { Rationale rewind Number.{ 0 1 0 } } «rationale/rewind/0.1.0.md» }
   { { Vision media-center Number.{ 0 7 0 } } «vision/media-center/0.7.0.md» }
+  { { Vision media-center-display Number.{ 0 3 0 } } «vision/media-center-display/0.3.0.md» }
   { { Notion listener Number.{ 2 2 0 } } «notion/listener/2.2.0.md» }
   { { Vision exchange Number.{ 0 1 0 } } «vision/exchange/0.1.0.md» }
   { { Intent path Number.{ 0 2 0 } } «intent/path/0.2.0.md» }
