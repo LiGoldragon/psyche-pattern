@@ -4,7 +4,7 @@
   { { Intent committer Number.{ 0 1 0 } } «intent/committer/0.1.0.md» }
   { { Intent configuration Number.{ 0 1 0 } } «intent/configuration/0.1.0.md» }
   { { Intent coordination Number.{ 0 1 0 } } «intent/coordination/0.1.0.md» }
-  { { Intent ontology Number.{ 0 2 0 } } «intent/ontology/0.2.0.md» }
+  { { Intent ontology Number.{ 0 3 0 } } «intent/ontology/0.3.0.md» }
   { { Intent design-faculty-communication Number.{ 0 1 1 } } «intent/design-faculty-communication/0.1.1.md» }
   { { Intent design-use Number.{ 0 2 0 } } «intent/design-use/0.2.0.md» }
   { { Intent assistance-use Number.{ 0 1 0 } } «intent/assistance-use/0.1.0.md» }
