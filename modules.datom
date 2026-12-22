@@ -214,4 +214,5 @@
   { { Intent psychic-context Number.{ 1 0 0 } } «intent/psychic-context/1.0.0.md» }
   { { Intent psychic-types Number.{ 0 1 0 } } «intent/psychic-types/0.1.0.md» }
   { { Intent somatic-context Number.{ 0 3 0 } } «intent/somatic-context/0.3.0.md» }
-  { { Intent somatic-types Number.{ 0 1 0 } } «intent/somatic-types/0.1.0.md» } ]
+  { { Intent somatic-types Number.{ 0 1 0 } } «intent/somatic-types/0.1.0.md» }
+  { { Vision ethos-layers Number.{ 0 2 0 } } «vision/ethos-layers/0.2.0.md» } ]
