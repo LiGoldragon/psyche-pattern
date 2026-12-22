@@ -64,6 +64,7 @@
   { { Vision ethos-nexus Number.{ 0 1 2 } } «vision/ethos-nexus/0.1.2.md» }
   { { Vision ethos-roots Number.{ 0 1 1 } } «vision/ethos-roots/0.1.1.md» }
   { { Vision ethos-scope Number.{ 0 1 2 } } «vision/ethos-scope/0.1.2.md» }
+  { { Vision ethos-signal Number.{ 0 2 0 } } «vision/ethos-signal/0.2.0.md» }
   { { Vision ethos-traits Number.{ 0 1 1 } } «vision/ethos-traits/0.1.1.md» }
   { { Vision ethos-types Number.{ 0 1 3 } } «vision/ethos-types/0.1.3.md» }
   { { Vision ethos-types Number.{ 1 1 0 } } «vision/ethos-types/1.1.0.md» }
