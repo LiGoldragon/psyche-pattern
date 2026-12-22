@@ -87,7 +87,6 @@
   { { Vision jupiter Number.{ 0 1 0 } } «vision/jupiter/0.1.0.md» }
   { { Vision harness-nexus Number.{ 0 1 1 } } «vision/harness-nexus/0.1.1.md» }
   { { Vision capsule-nexus Number.{ 0 1 1 } } «vision/capsule-nexus/0.1.1.md» }
-  { { Vision high-level-view Number.{ 0 1 0 } } «vision/high-level-view/0.1.0.md» }
   { { Vision horizon Number.{ 0 1 0 } } «vision/horizon/0.1.0.md» }
   { { Vision interpretation Number.{ 0 1 0 } } «vision/interpretation/0.1.0.md» }
   { { Vision ketu Number.{ 0 1 0 } } «vision/ketu/0.1.0.md» }
@@ -139,7 +138,6 @@
   { { Vision short-sema Number.{ 0 1 1 } } «vision/short-sema/0.1.1.md» }
   { { Vision signal Number.{ 0 1 1 } } «vision/signal/0.1.1.md» }
   { { Vision subflows Number.{ 0 1 1 } } «vision/subflows/0.1.1.md» }
-  { { Vision symbols Number.{ 0 1 0 } } «vision/symbols/0.1.0.md» }
   { { Vision venus Number.{ 0 1 0 } } «vision/venus/0.1.0.md» }
   { { Vision sun Number.{ 0 1 0 } } «vision/sun/0.1.0.md» }
   { { Vision system-one Number.{ 0 1 0 } } «vision/system-one/0.1.0.md» }
