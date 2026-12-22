@@ -95,6 +95,7 @@
   { { Vision long-nexus Number.{ 0 1 0 } } «vision/long-nexus/0.1.0.md» }
   { { Vision long-sema Number.{ 0 1 0 } } «vision/long-sema/0.1.0.md» }
   { { Vision loom Number.{ 0 1 0 } } «vision/loom/0.1.0.md» }
+  { { Vision loom-system Number.{ 0 1 0 } } «vision/loom-system/0.1.0.md» }
   { { Vision mars Number.{ 0 1 0 } } «vision/mars/0.1.0.md» }
   { { Vision matrix Number.{ 0 1 1 } } «vision/matrix/0.1.1.md» }
   { { Vision mind-aspect Number.{ 0 1 0 } } «vision/mind-aspect/0.1.0.md» }
