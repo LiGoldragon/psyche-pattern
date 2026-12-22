@@ -29,7 +29,6 @@
   { { Intent faculty Number.{ 0 1 0 } } «intent/faculty/0.1.0.md» }
   { { Intent work Number.{ 0 1 1 } } «intent/work/0.1.1.md» }
   { { Vision account Number.{ 0 1 0 } } «vision/account/0.1.0.md» }
-  { { Vision anatomy Number.{ 0 1 0 } } «vision/anatomy/0.1.0.md» }
   { { Vision aspects Number.{ 0 1 1 } } «vision/aspects/0.1.1.md» }
   { { Vision context-modules Number.{ 0 1 1 } } «vision/context-modules/0.1.1.md» }
   { { Vision belief-nexus Number.{ 0 1 1 } } «vision/belief-nexus/0.1.1.md» }
