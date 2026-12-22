@@ -157,7 +157,7 @@
   { { Knowledge faculty-modules Number.{ 0 1 1 } } «knowledge/faculty-modules/0.1.1.md» }
   { { Knowledge flow-control Number.{ 0 1 1 } } «knowledge/flow-control/0.1.1.md» }
   { { Knowledge flow-messaging Number.{ 0 1 2 } } «knowledge/flow-messaging/0.1.2.md» }
-  { { Knowledge flow-messaging Number.{ 0 2 0 } } «knowledge/flow-messaging/0.2.0.md» }
+  { { Knowledge flow-messaging Number.{ 0 2 1 } } «knowledge/flow-messaging/0.2.1.md» }
   { { Knowledge flow-message-replies Number.{ 0 1 2 } } «knowledge/flow-message-replies/0.1.2.md» }
   { { Knowledge flow-message-replies Number.{ 0 2 1 } } «knowledge/flow-message-replies/0.2.1.md» }
   { { Knowledge flow-recovery Number.{ 0 3 0 } } «knowledge/flow-recovery/0.3.0.md» }
