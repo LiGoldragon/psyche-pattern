@@ -1,6 +1,4 @@
 [ { { Intent context-modules Number.{ 0 1 0 } } «intent/context-modules/0.1.0.md» }
-  { { Intent code-design Number.{ 0 1 0 } } «intent/code-design/0.1.0.md» }
-  { { Intent coding-fibers Number.{ 0 1 0 } } «intent/coding-fibers/0.1.0.md» }
   { { Intent committer Number.{ 0 1 0 } } «intent/committer/0.1.0.md» }
   { { Intent configuration Number.{ 0 1 0 } } «intent/configuration/0.1.0.md» }
   { { Intent coordination Number.{ 0 1 0 } } «intent/coordination/0.1.0.md» }
@@ -27,7 +25,6 @@
   { { Intent relaying-the-living Number.{ 0 1 0 } } «intent/relaying-the-living/0.1.0.md» }
   { { Rationale representation Number.{ 0 1 0 } } «rationale/representation/0.1.0.md» }
   { { Intent faculty Number.{ 0 1 0 } } «intent/faculty/0.1.0.md» }
-  { { Intent work Number.{ 0 1 1 } } «intent/work/0.1.1.md» }
   { { Vision account Number.{ 0 1 0 } } «vision/account/0.1.0.md» }
   { { Vision aspects Number.{ 0 1 1 } } «vision/aspects/0.1.1.md» }
   { { Vision context-modules Number.{ 0 1 1 } } «vision/context-modules/0.1.1.md» }
@@ -202,7 +199,6 @@
   { { Intent committer-conduct Number.{ 0 1 0 } } «intent/committer-conduct/0.1.0.md» }
   { { Intent coordination-conduct Number.{ 0 1 0 } } «intent/coordination-conduct/0.1.0.md» }
   { { Intent heartbeat-conduct Number.{ 0 1 0 } } «intent/heartbeat-conduct/0.1.0.md» }
-  { { Intent implementer-conduct Number.{ 0 1 0 } } «intent/implementer-conduct/0.1.0.md» }
   { { Intent direction-system Number.{ 0 1 1 } } «intent/direction-system/0.1.1.md» }
   { { Intent direction-design Number.{ 0 2 3 } } «intent/direction-design/0.2.3.md» }
   { { Knowledge faculty-modules Number.{ 0 1 2 } } «knowledge/faculty-modules/0.1.2.md» }
