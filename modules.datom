@@ -164,7 +164,7 @@
   { { Intent representation Number.{ 0 13 0 } } «intent/representation/0.13.0.md» }
   { { Intent representation Number.{ 0 14 0 } } «intent/representation/0.14.0.md» }
   { { Intent representation Number.{ 0 15 0 } } «intent/representation/0.15.0.md» }
-  { { Intent representation Number.{ 0 22 1 } } «intent/representation/0.22.1.md» }
+  { { Intent representation Number.{ 0 22 2 } } «intent/representation/0.22.2.md» }
   { { Intent design-handover Number.{ 0 4 1 } } «intent/design-handover/0.4.1.md» }
   { { Intent design-handover Number.{ 0 4 2 } } «intent/design-handover/0.4.2.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent/notion-and-concept/0.1.0.md» }
@@ -217,4 +217,5 @@
   { { Intent edition Number.{ 0 2 0 } } «intent/edition/0.2.0.md» }
   { { Vision ethos-layers Number.{ 0 2 0 } } «vision/ethos-layers/0.2.0.md» }
   { { Vision ethos-multi-nexus Number.{ 0 1 0 } } «vision/ethos-multi-nexus/0.1.0.md» }
-  { { Vision ethos-design Number.{ 0 1 0 } } «vision/ethos-design/0.1.0.md» } ]
+  { { Vision ethos-design Number.{ 0 1 0 } } «vision/ethos-design/0.1.0.md» }
+  { { Vision change-dispatch Number.{ 0 1 0 } } «vision/change-dispatch/0.1.0.md» } ]
