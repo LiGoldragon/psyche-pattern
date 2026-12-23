@@ -206,7 +206,7 @@
   { { Rationale context-levels Number.{ 0 1 0 } } «rationale/context-levels/0.1.0.md» }
   { { Rationale nexus-meta-socket Number.{ 0 1 0 } } «rationale/nexus-meta-socket/0.1.0.md» }
   { { Intent spiritual-context Number.{ 0 6 0 } } «intent/spiritual-context/0.6.0.md» }
-  { { Intent spiritual-types Number.{ 0 1 0 } } «intent/spiritual-types/0.1.0.md» }
+  { { Intent spiritual-types Number.{ 0 2 0 } } «intent/spiritual-types/0.2.0.md» }
   { { Intent psychic-context Number.{ 1 0 0 } } «intent/psychic-context/1.0.0.md» }
   { { Intent psychic-types Number.{ 0 1 0 } } «intent/psychic-types/0.1.0.md» }
   { { Intent somatic-context Number.{ 0 3 0 } } «intent/somatic-context/0.3.0.md» }
