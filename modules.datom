@@ -103,8 +103,6 @@
   { { Vision module-version Number.{ 0 1 2 } } «vision/module-version/0.1.2.md» }
   { { Vision module-version Number.{ 0 2 0 } } «vision/module-version/0.2.0.md» }
   { { Vision module-file Number.{ 0 1 0 } } «vision/module-file/0.1.0.md» }
-  { { Vision edition Number.{ 0 1 0 } } «vision/edition/0.1.0.md» }
-  { { Vision edition Number.{ 0 2 0 } } «vision/edition/0.2.0.md» }
   { { Vision module-rationale Number.{ 0 1 0 } } «vision/module-rationale/0.1.0.md» }
   { { Vision nexus Number.{ 0 1 1 } } «vision/nexus/0.1.1.md» }
   { { Vision nexus Number.{ 1 2 1 } } «vision/nexus/1.2.1.md» }
