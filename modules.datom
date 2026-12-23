@@ -200,7 +200,7 @@
   { { Intent direction-system Number.{ 0 1 1 } } «intent/direction-system/0.1.1.md» }
   { { Intent direction-design Number.{ 0 2 3 } } «intent/direction-design/0.2.3.md» }
   { { Knowledge active-projects Number.{ 0 1 1 } } «knowledge/active-projects/0.1.1.md» }
-  { { Knowledge faculty-modules Number.{ 0 1 3 } } «knowledge/faculty-modules/0.1.3.md» }
+  { { Knowledge faculty-modules Number.{ 0 1 4 } } «knowledge/faculty-modules/0.1.4.md» }
   { { Rationale nexus-simplicity-rationale Number.{ 0 1 0 } } «rationale/nexus-simplicity-rationale/0.1.0.md» }
   { { Rationale context-levels Number.{ 0 1 0 } } «rationale/context-levels/0.1.0.md» }
   { { Rationale nexus-meta-socket Number.{ 0 1 0 } } «rationale/nexus-meta-socket/0.1.0.md» }
