@@ -164,7 +164,7 @@
   { { Intent representation Number.{ 0 13 0 } } «intent/representation/0.13.0.md» }
   { { Intent representation Number.{ 0 14 0 } } «intent/representation/0.14.0.md» }
   { { Intent representation Number.{ 0 15 0 } } «intent/representation/0.15.0.md» }
-  { { Intent representation Number.{ 0 22 0 } } «intent/representation/0.22.0.md» }
+  { { Intent representation Number.{ 0 22 1 } } «intent/representation/0.22.1.md» }
   { { Intent design-handover Number.{ 0 4 1 } } «intent/design-handover/0.4.1.md» }
   { { Intent design-handover Number.{ 0 4 2 } } «intent/design-handover/0.4.2.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent/notion-and-concept/0.1.0.md» }
@@ -187,6 +187,9 @@
   { { Intent path Number.{ 0 3 0 } } «intent/path/0.3.0.md» }
   { { Intent chat Number.{ 0 1 0 } } «intent/chat/0.1.0.md» }
   { { Intent hash-avoidance Number.{ 0 1 0 } } «intent/hash-avoidance/0.1.0.md» }
+  { { Rationale hash-avoidance-rationale Number.{ 0 1 0 } } «rationale/hash-avoidance-rationale/0.1.0.md» }
+  { { Intent aspect-directory Number.{ 0 1 0 } } «intent/aspect-directory/0.1.0.md» }
+  { { Rationale aspect-directory-rationale Number.{ 0 1 0 } } «rationale/aspect-directory-rationale/0.1.0.md» }
   { { Rationale chat-rationale Number.{ 0 1 0 } } «rationale/chat-rationale/0.1.0.md» }
   { { Intent context-integration Number.{ 0 1 0 } } «intent/context-integration/0.1.0.md» }
   { { Intent master-spirit Number.{ 0 1 0 } } «intent/master-spirit/0.1.0.md» }
