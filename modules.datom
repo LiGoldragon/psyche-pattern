@@ -109,6 +109,7 @@
   { { Vision nexus Number.{ 0 1 1 } } «vision/nexus/0.1.1.md» }
   { { Vision nexus Number.{ 1 2 1 } } «vision/nexus/1.2.1.md» }
   { { Vision nexus-coding Number.{ 0 1 0 } } «vision/nexus-coding/0.1.0.md» }
+  { { Vision nexus-translator Number.{ 0 1 2 } } «vision/nexus-translator/0.1.2.md» }
   { { Vision organic-runtime Number.{ 0 1 0 } } «vision/organic-runtime/0.1.0.md» }
   { { Vision organic-runtime-introspective-build Number.{ 0 1 0 } } «vision/organic-runtime-introspective-build/0.1.0.md» }
   { { Vision nix-builds Number.{ 0 1 0 } } «vision/nix-builds/0.1.0.md» }
