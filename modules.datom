@@ -220,4 +220,5 @@
   { { Vision ethos-design Number.{ 0 1 0 } } «vision/ethos-design/0.1.0.md» }
   { { Vision change-dispatch Number.{ 0 1 0 } } «vision/change-dispatch/0.1.0.md» }
   { { Intent minimal-intervention Number.{ 0 1 0 } } «intent/minimal-intervention/0.1.0.md» }
-  { { Rationale minimal-intervention Number.{ 0 1 0 } } «rationale/minimal-intervention/0.1.0.md» } ]
+  { { Rationale minimal-intervention Number.{ 0 1 0 } } «rationale/minimal-intervention/0.1.0.md» }
+  { { Vision trailing-optional-fields Number.{ 0 1 0 } } «vision/trailing-optional-fields/0.1.0.md» } ]
