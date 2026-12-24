@@ -164,7 +164,7 @@
   { { Intent representation Number.{ 0 13 0 } } «intent/representation/0.13.0.md» }
   { { Intent representation Number.{ 0 14 0 } } «intent/representation/0.14.0.md» }
   { { Intent representation Number.{ 0 15 0 } } «intent/representation/0.15.0.md» }
-  { { Intent representation Number.{ 0 22 2 } } «intent/representation/0.22.2.md» }
+  { { Intent representation Number.{ 0 23 0 } } «intent/representation/0.23.0.md» }
   { { Intent design-handover Number.{ 0 4 1 } } «intent/design-handover/0.4.1.md» }
   { { Intent design-handover Number.{ 0 4 2 } } «intent/design-handover/0.4.2.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent/notion-and-concept/0.1.0.md» }
@@ -191,7 +191,7 @@
   { { Intent aspect-directory Number.{ 0 1 0 } } «intent/aspect-directory/0.1.0.md» }
   { { Rationale aspect-directory-rationale Number.{ 0 1 0 } } «rationale/aspect-directory-rationale/0.1.0.md» }
   { { Rationale chat-rationale Number.{ 0 1 0 } } «rationale/chat-rationale/0.1.0.md» }
-  { { Intent context-integration Number.{ 0 1 0 } } «intent/context-integration/0.1.0.md» }
+  { { Intent context-integration Number.{ 0 2 0 } } «intent/context-integration/0.2.0.md» }
   { { Intent master-spirit Number.{ 0 1 0 } } «intent/master-spirit/0.1.0.md» }
   { { Intent relaying-the-master Number.{ 0 1 0 } } «intent/relaying-the-master/0.1.0.md» }
   { { Intent design-conduct Number.{ 2 4 0 } } «intent/design-conduct/2.4.0.md» }
@@ -218,4 +218,5 @@
   { { Vision ethos-layers Number.{ 0 2 0 } } «vision/ethos-layers/0.2.0.md» }
   { { Vision ethos-multi-nexus Number.{ 0 1 0 } } «vision/ethos-multi-nexus/0.1.0.md» }
   { { Vision ethos-design Number.{ 0 1 0 } } «vision/ethos-design/0.1.0.md» }
-  { { Vision change-dispatch Number.{ 0 1 0 } } «vision/change-dispatch/0.1.0.md» } ]
+  { { Vision change-dispatch Number.{ 0 1 0 } } «vision/change-dispatch/0.1.0.md» }
+  { { Intent minimal-intervention Number.{ 0 1 0 } } «intent/minimal-intervention/0.1.0.md» } ]
