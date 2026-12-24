@@ -62,7 +62,7 @@
   { { Vision ethos-scope Number.{ 0 1 3 } } «vision/ethos-scope/0.1.3.md» }
   { { Vision ethos-signal Number.{ 0 2 0 } } «vision/ethos-signal/0.2.0.md» }
   { { Vision ethos-traits Number.{ 0 1 1 } } «vision/ethos-traits/0.1.1.md» }
-  { { Vision ethos-types Number.{ 0 1 5 } } «vision/ethos-types/0.1.5.md» }
+  { { Vision ethos-types Number.{ 0 1 6 } } «vision/ethos-types/0.1.6.md» }
   { { Vision ethos-types Number.{ 1 1 0 } } «vision/ethos-types/1.1.0.md» }
   { { Vision faculty-design Number.{ 0 1 0 } } «vision/faculty-design/0.1.0.md» }
   { { Vision faculty-list Number.{ 0 1 2 } } «vision/faculty-list/0.1.2.md» }
