@@ -186,7 +186,6 @@
   { { Intent context-integration Number.{ 0 2 0 } } «intent/context-integration/0.2.0.md» }
   { { Intent master-spirit Number.{ 0 1 0 } } «intent/master-spirit/0.1.0.md» }
   { { Intent relaying-the-master Number.{ 0 1 0 } } «intent/relaying-the-master/0.1.0.md» }
-  { { Intent design-conduct Number.{ 2 4 0 } } «intent/design-conduct/2.4.0.md» }
   { { Intent exchange-conduct Number.{ 0 3 0 } } «intent/exchange-conduct/0.3.0.md» }
   { { Intent gathering-conduct Number.{ 0 1 0 } } «intent/gathering-conduct/0.1.0.md» }
   { { Intent direction-conduct Number.{ 1 1 0 } } «intent/direction-conduct/1.1.0.md» }
@@ -195,7 +194,7 @@
   { { Intent direction-system Number.{ 0 1 1 } } «intent/direction-system/0.1.1.md» }
   { { Intent direction-design Number.{ 0 2 3 } } «intent/direction-design/0.2.3.md» }
   { { Knowledge active-projects Number.{ 0 1 1 } } «knowledge/active-projects/0.1.1.md» }
-  { { Knowledge faculty-modules Number.{ 0 1 4 } } «knowledge/faculty-modules/0.1.4.md» }
+  { { Knowledge faculty-modules Number.{ 0 1 5 } } «knowledge/faculty-modules/0.1.5.md» }
   { { Rationale nexus-simplicity-rationale Number.{ 0 1 0 } } «rationale/nexus-simplicity-rationale/0.1.0.md» }
   { { Rationale context-levels Number.{ 0 1 0 } } «rationale/context-levels/0.1.0.md» }
   { { Rationale nexus-meta-socket Number.{ 0 1 0 } } «rationale/nexus-meta-socket/0.1.0.md» }
