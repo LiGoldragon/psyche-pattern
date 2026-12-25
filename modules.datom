@@ -71,7 +71,7 @@
   { { Vision herdr-session Number.{ 0 1 0 } } «vision/herdr-session/0.1.0.md» }
   { { Vision field-nexus Number.{ 0 1 0 } } «vision/field-nexus/0.1.0.md» }
   { { Vision flow-mcp Number.{ 0 1 0 } } «vision/flow-mcp/0.1.0.md» }
-  { { Vision flow-nexus Number.{ 0 2 1 } } «vision/flow-nexus/0.2.1.md» }
+  { { Vision flow-nexus Number.{ 0 2 2 } } «vision/flow-nexus/0.2.2.md» }
   { { Vision flow-nexus-messaging Number.{ 0 1 2 } } «vision/flow-nexus-messaging/0.1.2.md» }
   { { Vision flow-nexus-upgrade Number.{ 0 1 1 } } «vision/flow-nexus-upgrade/0.1.1.md» }
   { { Vision flow-socket-link Number.{ 0 1 1 } } «vision/flow-socket-link/0.1.1.md» }
