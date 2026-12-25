@@ -156,7 +156,7 @@
   { { Intent representation Number.{ 0 13 0 } } «intent/representation/0.13.0.md» }
   { { Intent representation Number.{ 0 14 0 } } «intent/representation/0.14.0.md» }
   { { Intent representation Number.{ 0 15 0 } } «intent/representation/0.15.0.md» }
-  { { Intent representation Number.{ 0 23 1 } } «intent/representation/0.23.1.md» }
+  { { Intent representation Number.{ 0 23 2 } } «intent/representation/0.23.2.md» }
   { { Intent design-handover Number.{ 0 4 1 } } «intent/design-handover/0.4.1.md» }
   { { Intent design-handover Number.{ 0 4 2 } } «intent/design-handover/0.4.2.md» }
   { { Intent notion-and-concept Number.{ 0 1 0 } } «intent/notion-and-concept/0.1.0.md» }
