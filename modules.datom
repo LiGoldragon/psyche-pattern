@@ -38,9 +38,9 @@
   { { Vision collaboration Number.{ 0 1 0 } } «vision/collaboration/0.1.0.md» }
   { { Vision concept-equalizing Number.{ 0 1 0 } } «vision/concept-equalizing/0.1.0.md» }
   { { Vision claude-tool-groups Number.{ 0 1 0 } } «vision/claude-tool-groups/0.1.0.md» }
-  { { Vision codex-tool-groups Number.{ 0 1 0 } } «vision/codex-tool-groups/0.1.0.md» }
+  { { Vision codex-tool-groups Number.{ 0 1 1 } } «vision/codex-tool-groups/0.1.1.md» }
   { { Vision committing Number.{ 0 1 0 } } «vision/committing/0.1.0.md» }
-  { { Vision complex Number.{ 1 1 2 } } «vision/complex/1.1.2.md» }
+  { { Vision complex Number.{ 1 1 3 } } «vision/complex/1.1.3.md» }
   { { Vision criomos Number.{ 0 1 1 } } «vision/criomos/0.1.1.md» }
   { { Vision criomos-nexus-development Number.{ 0 1 1 } } «vision/criomos-nexus-development/0.1.1.md» }
   { { Vision criomos-memory-ceiling Number.{ 0 1 1 } } «vision/criomos-memory-ceiling/0.1.1.md» }
@@ -143,12 +143,12 @@
   { { Vision x11 Number.{ 0 1 0 } } «vision/x11/0.1.0.md» }
   { { Knowledge active-projects Number.{ 0 1 0 } } «knowledge/active-projects/0.1.0.md» }
   { { Knowledge communication-recovery Number.{ 0 1 0 } } «knowledge/communication-recovery/0.1.0.md» }
-  { { Knowledge flow-control Number.{ 0 1 1 } } «knowledge/flow-control/0.1.1.md» }
+  { { Knowledge flow-control Number.{ 0 1 2 } } «knowledge/flow-control/0.1.2.md» }
   { { Knowledge flow-messaging Number.{ 0 1 2 } } «knowledge/flow-messaging/0.1.2.md» }
   { { Knowledge flow-messaging Number.{ 0 2 2 } } «knowledge/flow-messaging/0.2.2.md» }
   { { Knowledge flow-message-replies Number.{ 0 1 2 } } «knowledge/flow-message-replies/0.1.2.md» }
   { { Knowledge flow-message-replies Number.{ 0 2 1 } } «knowledge/flow-message-replies/0.2.1.md» }
-  { { Knowledge flow-recovery Number.{ 0 3 0 } } «knowledge/flow-recovery/0.3.0.md» }
+  { { Knowledge flow-recovery Number.{ 0 3 1 } } «knowledge/flow-recovery/0.3.1.md» }
   { { Knowledge message-delivery Number.{ 0 1 3 } } «knowledge/message-delivery/0.1.3.md» }
   { { Intent representation Number.{ 0 10 1 } } «intent/representation/0.10.1.md» }
   { { Intent representation Number.{ 0 11 0 } } «intent/representation/0.11.0.md» }
