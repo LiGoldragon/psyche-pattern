@@ -1,7 +1,6 @@
 [ { { Intent context-modules Number.{ 0 1 0 } } «intent/context-modules/0.1.0.md» }
   { { Intent committer Number.{ 0 1 0 } } «intent/committer/0.1.0.md» }
   { { Intent configuration Number.{ 0 1 0 } } «intent/configuration/0.1.0.md» }
-  { { Intent coordination Number.{ 0 1 0 } } «intent/coordination/0.1.0.md» }
   { { Intent ontology Number.{ 0 3 0 } } «intent/ontology/0.3.0.md» }
   { { Intent design-faculty-communication Number.{ 0 1 1 } } «intent/design-faculty-communication/0.1.1.md» }
   { { Intent design-use Number.{ 0 2 0 } } «intent/design-use/0.2.0.md» }
@@ -70,8 +69,6 @@
   { { Vision far-sema Number.{ 0 1 0 } } «vision/far-sema/0.1.0.md» }
   { { Vision far-versioning Number.{ 0 1 0 } } «vision/far-versioning/0.1.0.md» }
   { { Vision herdr-session Number.{ 0 1 0 } } «vision/herdr-session/0.1.0.md» }
-  { { Vision field-aspect Number.{ 0 1 0 } } «vision/field-aspect/0.1.0.md» }
-  { { Vision field-handover Number.{ 0 1 0 } } «vision/field-handover/0.1.0.md» }
   { { Vision field-nexus Number.{ 0 1 0 } } «vision/field-nexus/0.1.0.md» }
   { { Vision flow-mcp Number.{ 0 1 0 } } «vision/flow-mcp/0.1.0.md» }
   { { Vision flow-nexus Number.{ 0 2 1 } } «vision/flow-nexus/0.2.1.md» }
@@ -93,8 +90,6 @@
   { { Vision loom-system Number.{ 0 1 0 } } «vision/loom-system/0.1.0.md» }
   { { Vision mars Number.{ 0 1 0 } } «vision/mars/0.1.0.md» }
   { { Vision matrix Number.{ 0 1 1 } } «vision/matrix/0.1.1.md» }
-  { { Vision mind-aspect Number.{ 0 1 0 } } «vision/mind-aspect/0.1.0.md» }
-  { { Vision mind-handover Number.{ 0 1 0 } } «vision/mind-handover/0.1.0.md» }
   { { Vision mind-nexus Number.{ 0 1 0 } } «vision/mind-nexus/0.1.0.md» }
   { { Vision model-modules Number.{ 0 1 0 } } «vision/model-modules/0.1.0.md» }
   { { Vision model-roles Number.{ 0 1 1 } } «vision/model-roles/0.1.1.md» }
@@ -119,8 +114,6 @@
   { { Vision protos-languages Number.{ 0 1 0 } } «vision/protos-languages/0.1.0.md» }
   { { Vision protos-nexus Number.{ 0 1 0 } } «vision/protos-nexus/0.1.0.md» }
   { { Vision protos-style Number.{ 0 1 0 } } «vision/protos-style/0.1.0.md» }
-  { { Vision psyche Number.{ 0 1 0 } } «vision/psyche/0.1.0.md» }
-  { { Vision psyche-aspect Number.{ 0 1 0 } } «vision/psyche-aspect/0.1.0.md» }
   { { Vision psyche-nexus Number.{ 0 1 0 } } «vision/psyche-nexus/0.1.0.md» }
   { { Vision psyche-fable Number.{ 0 1 0 } } «vision/psyche-fable/0.1.0.md» }
   { { Vision quality Number.{ 0 1 1 } } «vision/quality/0.1.1.md» }
@@ -198,7 +191,6 @@
   { { Intent gathering-conduct Number.{ 0 1 0 } } «intent/gathering-conduct/0.1.0.md» }
   { { Intent direction-conduct Number.{ 1 1 0 } } «intent/direction-conduct/1.1.0.md» }
   { { Intent committer-conduct Number.{ 0 1 0 } } «intent/committer-conduct/0.1.0.md» }
-  { { Intent coordination-conduct Number.{ 0 1 0 } } «intent/coordination-conduct/0.1.0.md» }
   { { Intent heartbeat-conduct Number.{ 0 1 0 } } «intent/heartbeat-conduct/0.1.0.md» }
   { { Intent direction-system Number.{ 0 1 1 } } «intent/direction-system/0.1.1.md» }
   { { Intent direction-design Number.{ 0 2 3 } } «intent/direction-design/0.2.3.md» }
