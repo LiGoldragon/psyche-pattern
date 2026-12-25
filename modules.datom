@@ -214,4 +214,5 @@
   { { Vision trailing-optional-fields Number.{ 0 1 0 } } «vision/trailing-optional-fields/0.1.0.md» }
   { { Vision ethos Number.{ 1 0 0 } } «vision/ethos/1.0.0.md» }
   { { Vision permaflow-id Number.{ 0 1 1 } } «vision/permaflow-id/0.1.1.md» }
-  { { Intent design-conduct Number.{ 3 0 0 } } «intent/design-conduct/3.0.0.md» } ]
+  { { Intent design-conduct Number.{ 3 0 0 } } «intent/design-conduct/3.0.0.md» }
+  { { Rationale ethos-layers-rationale Number.{ 0 1 0 } } «rationale/ethos-layers-rationale/0.1.0.md» } ]
