@@ -218,4 +218,5 @@
   { { Rationale ethos-layers-rationale Number.{ 0 1 0 } } rationale/ethos-layers-rationale/0.1.0.md }
   { { Vision flow-nexus-handover Number.{ 0 1 0 } } vision/flow-nexus-handover/0.1.0.md }
   { { Vision logos Number.{ 0 2 0 } } vision/logos/0.2.0.md }
-  { { Intent logion Number.{ 0 1 0 } } intent/logion/0.1.0.md } ]
+  { { Intent logion Number.{ 0 1 0 } } intent/logion/0.1.0.md }
+  { { Vision protos-layers Number.{ 0 1 0 } } vision/protos-layers/0.1.0.md } ]
