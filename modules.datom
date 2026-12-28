@@ -214,7 +214,7 @@
   { { Rationale ethos-layers-rationale Number.{ 0 1 0 } } rationale/ethos-layers-rationale/0.1.0.md }
   { { Vision flow-nexus-handover Number.{ 0 1 0 } } vision/flow-nexus-handover/0.1.0.md }
   { { Vision logos Number.{ 0 2 0 } } vision/logos/0.2.0.md }
-  { { Intent logion Number.{ 0 1 0 } } intent/logion/0.1.0.md }
+  { { Intent logion Number.{ 0 2 0 } } intent/logion/0.2.0.md }
   { { Vision protos-layers Number.{ 0 2 0 } } vision/protos-layers/0.2.0.md }
   { { Vision thread-selector Number.{ 0 2 1 } } vision/thread-selector/0.2.1.md }
   { { Intent kinetic-and-static-forms Number.{ 0 1 0 } } intent/kinetic-and-static-forms/0.1.0.md }
@@ -222,4 +222,6 @@
   { { Intent domain-branch Number.{ 0 1 0 } } intent/domain-branch/0.1.0.md }
   { { Vision master-laptop Number.{ 0 1 0 } } vision/master-laptop/0.1.0.md }
   { { Vision process-call-library Number.{ 0 1 0 } } vision/process-call-library/0.1.0.md }
-  { { Vision translator-tuning Number.{ 0 2 0 } } vision/translator-tuning/0.2.0.md } ]
+  { { Vision translator-tuning Number.{ 0 2 0 } } vision/translator-tuning/0.2.0.md }
+  { { Vision mechos Number.{ 0 1 0 } } vision/mechos/0.1.0.md }
+  { { Vision protos-meta Number.{ 0 1 0 } } vision/protos-meta/0.1.0.md } ]
