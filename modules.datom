@@ -222,4 +222,5 @@
   { { Vision thread-selector Number.{ 0 2 1 } } vision/thread-selector/0.2.1.md }
   { { Intent kinetic-and-static-forms Number.{ 0 1 0 } } intent/kinetic-and-static-forms/0.1.0.md }
   { { Intent internet-access Number.{ 0 1 0 } } intent/internet-access/0.1.0.md }
-  { { Intent domain-branch Number.{ 0 1 0 } } intent/domain-branch/0.1.0.md } ]
+  { { Intent domain-branch Number.{ 0 1 0 } } intent/domain-branch/0.1.0.md }
+  { { Vision master-laptop Number.{ 0 1 0 } } vision/master-laptop/0.1.0.md } ]
