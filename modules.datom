@@ -219,7 +219,7 @@
   { { Vision logos Number.{ 0 2 0 } } vision/logos/0.2.0.md }
   { { Intent logion Number.{ 0 1 0 } } intent/logion/0.1.0.md }
   { { Vision protos-layers Number.{ 0 1 0 } } vision/protos-layers/0.1.0.md }
-  { { Vision thread-selector Number.{ 0 2 0 } } vision/thread-selector/0.2.0.md }
+  { { Vision thread-selector Number.{ 0 2 1 } } vision/thread-selector/0.2.1.md }
   { { Intent kinetic-and-static-forms Number.{ 0 1 0 } } intent/kinetic-and-static-forms/0.1.0.md }
   { { Intent internet-access Number.{ 0 1 0 } } intent/internet-access/0.1.0.md }
   { { Intent domain-branch Number.{ 0 1 0 } } intent/domain-branch/0.1.0.md } ]
