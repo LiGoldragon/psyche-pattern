@@ -33,13 +33,11 @@
   { { Vision chronos Number.{ 0 1 1 } } vision/chronos/0.1.1.md }
   { { Vision claude-no-artifact Number.{ 0 1 0 } } vision/claude-no-artifact/0.1.0.md }
   { { Vision clojure Number.{ 0 1 1 } } vision/clojure/0.1.1.md }
-  { { Vision code Number.{ 0 1 0 } } vision/code/0.1.0.md }
   { { Vision codex-harness-nexus Number.{ 0 1 1 } } vision/codex-harness-nexus/0.1.1.md }
   { { Vision collaboration Number.{ 0 1 0 } } vision/collaboration/0.1.0.md }
   { { Vision concept-equalizing Number.{ 0 1 0 } } vision/concept-equalizing/0.1.0.md }
   { { Vision claude-tool-groups Number.{ 0 1 0 } } vision/claude-tool-groups/0.1.0.md }
   { { Vision codex-tool-groups Number.{ 0 1 1 } } vision/codex-tool-groups/0.1.1.md }
-  { { Vision committing Number.{ 0 1 0 } } vision/committing/0.1.0.md }
   { { Vision complex Number.{ 1 1 4 } } vision/complex/1.1.4.md }
   { { Vision criomos Number.{ 0 1 1 } } vision/criomos/0.1.1.md }
   { { Vision criomos-nexus-development Number.{ 0 1 1 } } vision/criomos-nexus-development/0.1.1.md }
@@ -130,7 +128,6 @@
   { { Vision venus Number.{ 0 1 0 } } vision/venus/0.1.0.md }
   { { Vision sun Number.{ 0 1 0 } } vision/sun/0.1.0.md }
   { { Vision system-one Number.{ 0 1 0 } } vision/system-one/0.1.0.md }
-  { { Vision testing Number.{ 0 1 0 } } vision/testing/0.1.0.md }
   { { Vision thread-management Number.{ 0 1 0 } } vision/thread-management/0.1.0.md }
   { { Vision thread-management Number.{ 0 2 0 } } vision/thread-management/0.2.0.md }
   { { Vision thread-management-rationale Number.{ 0 1 0 } } vision/thread-management-rationale/0.1.0.md }
