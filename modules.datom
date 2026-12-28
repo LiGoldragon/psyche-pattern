@@ -223,4 +223,5 @@
   { { Vision process-call-library Number.{ 0 1 0 } } vision/process-call-library/0.1.0.md }
   { { Vision translator-tuning Number.{ 0 2 0 } } vision/translator-tuning/0.2.0.md }
   { { Vision mechos Number.{ 0 1 0 } } vision/mechos/0.1.0.md }
-  { { Vision protos-meta Number.{ 0 1 0 } } vision/protos-meta/0.1.0.md } ]
+  { { Vision protos-meta Number.{ 0 1 0 } } vision/protos-meta/0.1.0.md }
+  { { Vision polyglot-translator Number.{ 0 1 0 } } vision/polyglot-translator/0.1.0.md } ]
