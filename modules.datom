@@ -173,7 +173,7 @@
   { { Vision media-center-display Number.{ 0 3 0 } } vision/media-center-display/0.3.0.md }
   { { Notion listener Number.{ 2 2 0 } } notion/listener/2.2.0.md }
   { { Vision exchange Number.{ 0 1 1 } } vision/exchange/0.1.1.md }
-  { { Intent path Number.{ 0 3 0 } } intent/path/0.3.0.md }
+  { { Intent path Number.{ 0 4 0 } } intent/path/0.4.0.md }
   { { Intent chat Number.{ 0 1 0 } } intent/chat/0.1.0.md }
   { { Intent hash-avoidance Number.{ 0 1 0 } } intent/hash-avoidance/0.1.0.md }
   { { Rationale hash-avoidance-rationale Number.{ 0 1 0 } } rationale/hash-avoidance-rationale/0.1.0.md }
