@@ -220,4 +220,9 @@
   { { Vision criome-continuation Number.{ 0 1 1 } } vision/criome-continuation/0.1.1.md }
   { { Intent continuation-legitimacy Number.{ 0 1 1 } } intent/continuation-legitimacy/0.1.1.md }
   { { Vision logos Number.{ 1 0 2 } } vision/logos/1.0.2.md }
-  { { Vision logos-types Number.{ 1 1 2 } } vision/logos-types/1.1.2.md } ]
+  { { Vision logos-types Number.{ 1 1 2 } } vision/logos-types/1.1.2.md }
+  { { Vision ancestral-address Number.{ 0 1 0 } } vision/ancestral-address/0.1.0.md }
+  { { Vision illegitimate-history Number.{ 0 1 0 } } vision/illegitimate-history/0.1.0.md }
+  { { Vision no-final-fix Number.{ 0 1 0 } } vision/no-final-fix/0.1.0.md }
+  { { Vision simple-criome Number.{ 0 1 0 } } vision/simple-criome/0.1.0.md }
+  { { Vision complex-criome Number.{ 0 1 0 } } vision/complex-criome/0.1.0.md } ]
