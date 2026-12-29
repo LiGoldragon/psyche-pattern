@@ -53,15 +53,15 @@
   { { Vision logos Number.{ 0 1 0 } } vision/logos/0.1.0.md }
   { { Vision logos-imports Number.{ 0 1 0 } } vision/logos-imports/0.1.0.md }
   { { Vision logos-layout Number.{ 0 1 0 } } vision/logos-layout/0.1.0.md }
-  { { Vision logos-nexus Number.{ 0 1 0 } } vision/logos-nexus/0.1.0.md }
+  { { Vision logos-nexus Number.{ 0 1 1 } } vision/logos-nexus/0.1.1.md }
   { { Vision logos-roots Number.{ 0 1 0 } } vision/logos-roots/0.1.0.md }
-  { { Vision logos-scope Number.{ 0 1 0 } } vision/logos-scope/0.1.0.md }
+  { { Vision logos-scope Number.{ 0 1 1 } } vision/logos-scope/0.1.1.md }
   { { Vision logos-signal Number.{ 0 1 0 } } vision/logos-signal/0.1.0.md }
   { { Vision logos-traits Number.{ 0 1 0 } } vision/logos-traits/0.1.0.md }
   { { Vision logos-types Number.{ 0 1 0 } } vision/logos-types/0.1.0.md }
   { { Vision ethos-types Number.{ 1 1 1 } } vision/ethos-types/1.1.1.md }
   { { Vision faculty-design Number.{ 0 1 0 } } vision/faculty-design/0.1.0.md }
-  { { Vision faculty-list Number.{ 0 1 3 } } vision/faculty-list/0.1.3.md }
+  { { Vision faculty-list Number.{ 0 1 4 } } vision/faculty-list/0.1.4.md }
   { { Vision faculty-name Number.{ 0 1 3 } } vision/faculty-name/0.1.3.md }
   { { Vision far-flow-nexus Number.{ 0 1 0 } } vision/far-flow-nexus/0.1.0.md }
   { { Vision far-sema Number.{ 0 1 0 } } vision/far-sema/0.1.0.md }
@@ -93,7 +93,7 @@
   { { Vision model-roles Number.{ 0 1 2 } } vision/model-roles/0.1.2.md }
   { { Vision module-version Number.{ 0 1 1 } } vision/module-version/0.1.1.md }
   { { Vision module-version Number.{ 0 1 2 } } vision/module-version/0.1.2.md }
-  { { Vision module-version Number.{ 0 2 1 } } vision/module-version/0.2.1.md }
+  { { Vision module-version Number.{ 0 2 2 } } vision/module-version/0.2.2.md }
   { { Vision module-file Number.{ 0 1 0 } } vision/module-file/0.1.0.md }
   { { Vision module-rationale Number.{ 0 1 0 } } vision/module-rationale/0.1.0.md }
   { { Vision nexus Number.{ 0 1 4 } } vision/nexus/0.1.4.md }
@@ -148,7 +148,7 @@
   { { Intent design-handover Number.{ 0 4 3 } } intent/design-handover/0.4.3.md }
   { { Intent notion-and-concept Number.{ 0 1 0 } } intent/notion-and-concept/0.1.0.md }
   { { Vision logos-syntax Number.{ 0 1 0 } } vision/logos-syntax/0.1.0.md }
-  { { Vision logos-in-logos Number.{ 0 1 0 } } vision/logos-in-logos/0.1.0.md }
+  { { Vision logos-in-logos Number.{ 0 1 1 } } vision/logos-in-logos/0.1.1.md }
   { { Vision datom-syntax Number.{ 0 1 4 } } vision/datom-syntax/0.1.4.md }
   { { Vision datom-syntax Number.{ 1 1 0 } } vision/datom-syntax/1.1.0.md }
   { { Vision organism Number.{ 0 1 2 } } vision/organism/0.1.2.md }
@@ -220,4 +220,6 @@
   { { Vision criad Number.{ 0 1 0 } } vision/criad/0.1.0.md }
   { { Vision criad-horizon Number.{ 0 1 0 } } vision/criad-horizon/0.1.0.md }
   { { Vision criome-continuation Number.{ 0 1 0 } } vision/criome-continuation/0.1.0.md }
-  { { Intent continuation-legitimacy Number.{ 0 1 0 } } intent/continuation-legitimacy/0.1.0.md } ]
+  { { Intent continuation-legitimacy Number.{ 0 1 0 } } intent/continuation-legitimacy/0.1.0.md }
+  { { Vision logos Number.{ 1 0 2 } } vision/logos/1.0.2.md }
+  { { Vision logos-types Number.{ 1 1 2 } } vision/logos-types/1.1.2.md } ]
