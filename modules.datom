@@ -222,4 +222,6 @@
   { { Intent expression Number.{ 0 1 0 } } intent/expression/0.1.0.md }
   { { Intent diagram Number.{ 0 1 0 } } intent/diagram/0.1.0.md }
   { { Vision criad Number.{ 0 1 0 } } vision/criad/0.1.0.md }
-  { { Vision criad-horizon Number.{ 0 1 0 } } vision/criad-horizon/0.1.0.md } ]
+  { { Vision criad-horizon Number.{ 0 1 0 } } vision/criad-horizon/0.1.0.md }
+  { { Vision criome-continuation Number.{ 0 1 0 } } vision/criome-continuation/0.1.0.md }
+  { { Intent continuation-legitimacy Number.{ 0 1 0 } } intent/continuation-legitimacy/0.1.0.md } ]
