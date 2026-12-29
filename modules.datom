@@ -59,7 +59,6 @@
   { { Vision logos-signal Number.{ 0 1 0 } } vision/logos-signal/0.1.0.md }
   { { Vision logos-traits Number.{ 0 1 0 } } vision/logos-traits/0.1.0.md }
   { { Vision logos-types Number.{ 0 1 1 } } vision/logos-types/0.1.1.md }
-  { { Vision ethos-types Number.{ 1 1 1 } } vision/ethos-types/1.1.1.md }
   { { Vision faculty-design Number.{ 0 1 0 } } vision/faculty-design/0.1.0.md }
   { { Vision faculty-list Number.{ 0 1 4 } } vision/faculty-list/0.1.4.md }
   { { Vision faculty-name Number.{ 0 1 3 } } vision/faculty-name/0.1.3.md }
@@ -197,7 +196,6 @@
   { { Intent minimal-intervention Number.{ 0 1 0 } } intent/minimal-intervention/0.1.0.md }
   { { Rationale minimal-intervention Number.{ 0 1 0 } } rationale/minimal-intervention/0.1.0.md }
   { { Vision trailing-optional-fields Number.{ 0 1 0 } } vision/trailing-optional-fields/0.1.0.md }
-  { { Vision ethos Number.{ 1 0 1 } } vision/ethos/1.0.1.md }
   { { Vision permaflow-id Number.{ 0 1 3 } } vision/permaflow-id/0.1.3.md }
   { { Intent design-conduct Number.{ 3 1 0 } } intent/design-conduct/3.1.0.md }
   { { Rationale logos-layers-rationale Number.{ 0 1 0 } } rationale/logos-layers-rationale/0.1.0.md }
