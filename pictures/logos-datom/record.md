@@ -1,4 +1,4 @@
-# ethos-datom
+# logos-datom
 
 - Approval day: 2026-11-21.
 - Approval words: «The Ethos Datom image is great and can be used for the syntax module.»
@@ -8,3 +8,4 @@
 - Module served: A syntax module. The words do not settle whether this is the Datom module, the Ethos module, or both.
 - Preserved evidence: `picture.png` and `picture.svg` are the approved assets.
 - Provenance gaps: No exact approval-time source survives; no four-list audit was recorded.
+- Relabelled: 2026-12-29, after the approval, when the language Ethos was named Logos: the label «Ethos» became «Logos», and the picture ethos-datom became logos-datom. Nothing else in it changed.

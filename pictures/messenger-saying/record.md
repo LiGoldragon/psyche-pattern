@@ -8,3 +8,4 @@
 - Module served: The planned Messenger Nexus module; its exact module identifier and path are not recorded.
 - Preserved evidence: `picture.png` and `picture.svg` are the approved assets.
 - Provenance gaps: No exact approval-time source survives; no exact per-picture living words or four-list audit was recorded.
+- Relabelled: 2026-12-29, after the approval, when the language Ethos was named Logos: the label «Ethos» became «Logos». Nothing else in it changed.
