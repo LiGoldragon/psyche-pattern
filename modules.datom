@@ -152,7 +152,7 @@
   { { Vision datom-syntax Number.{ 1 1 0 } } vision/datom-syntax/1.1.0.md }
   { { Vision organism Number.{ 0 1 2 } } vision/organism/0.1.2.md }
   { { Vision claude-thread Number.{ 0 1 0 } } vision/claude-thread/0.1.0.md }
-  { { Vision criome Number.{ 0 2 0 } } vision/criome/0.2.0.md }
+  { { Vision criome Number.{ 0 2 1 } } vision/criome/0.2.1.md }
   { { Vision knowledge-patterns Number.{ 0 1 0 } } vision/knowledge-patterns/0.1.0.md }
   { { Vision single-minded-thread Number.{ 0 1 0 } } vision/single-minded-thread/0.1.0.md }
   { { Rationale single-minded-thread Number.{ 0 1 0 } } rationale/single-minded-thread/0.1.0.md }
@@ -215,9 +215,9 @@
   { { Intent master-time Number.{ 0 1 0 } } intent/master-time/0.1.0.md }
   { { Intent expression Number.{ 0 1 0 } } intent/expression/0.1.0.md }
   { { Intent diagram Number.{ 0 1 0 } } intent/diagram/0.1.0.md }
-  { { Vision criad Number.{ 0 1 0 } } vision/criad/0.1.0.md }
-  { { Vision criad-horizon Number.{ 0 1 0 } } vision/criad-horizon/0.1.0.md }
-  { { Vision criome-continuation Number.{ 0 1 0 } } vision/criome-continuation/0.1.0.md }
-  { { Intent continuation-legitimacy Number.{ 0 1 0 } } intent/continuation-legitimacy/0.1.0.md }
+  { { Vision criad Number.{ 0 1 1 } } vision/criad/0.1.1.md }
+  { { Vision criad-horizon Number.{ 0 1 1 } } vision/criad-horizon/0.1.1.md }
+  { { Vision criome-continuation Number.{ 0 1 1 } } vision/criome-continuation/0.1.1.md }
+  { { Intent continuation-legitimacy Number.{ 0 1 1 } } intent/continuation-legitimacy/0.1.1.md }
   { { Vision logos Number.{ 1 0 2 } } vision/logos/1.0.2.md }
   { { Vision logos-types Number.{ 1 1 2 } } vision/logos-types/1.1.2.md } ]
