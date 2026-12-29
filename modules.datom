@@ -32,7 +32,7 @@
   { { Vision moon Number.{ 0 1 0 } } vision/moon/0.1.0.md }
   { { Vision chronos Number.{ 0 1 2 } } vision/chronos/0.1.2.md }
   { { Vision claude-no-artifact Number.{ 0 1 0 } } vision/claude-no-artifact/0.1.0.md }
-  { { Vision clojure Number.{ 0 1 2 } } vision/clojure/0.1.2.md }
+  { { Vision clojure Number.{ 0 1 3 } } vision/clojure/0.1.3.md }
   { { Vision codex-harness-nexus Number.{ 0 1 2 } } vision/codex-harness-nexus/0.1.2.md }
   { { Vision collaboration Number.{ 0 1 0 } } vision/collaboration/0.1.0.md }
   { { Vision concept-equalizing Number.{ 0 1 0 } } vision/concept-equalizing/0.1.0.md }
@@ -51,14 +51,14 @@
   { { Vision energy-management Number.{ 0 1 1 } } vision/energy-management/0.1.1.md }
   { { Vision energy-nexus Number.{ 1 1 3 } } vision/energy-nexus/1.1.3.md }
   { { Vision logos Number.{ 0 1 0 } } vision/logos/0.1.0.md }
-  { { Vision logos-imports Number.{ 0 1 0 } } vision/logos-imports/0.1.0.md }
+  { { Vision logos-imports Number.{ 0 1 1 } } vision/logos-imports/0.1.1.md }
   { { Vision logos-layout Number.{ 0 1 0 } } vision/logos-layout/0.1.0.md }
   { { Vision logos-nexus Number.{ 0 1 1 } } vision/logos-nexus/0.1.1.md }
-  { { Vision logos-roots Number.{ 0 1 0 } } vision/logos-roots/0.1.0.md }
-  { { Vision logos-scope Number.{ 0 1 1 } } vision/logos-scope/0.1.1.md }
+  { { Vision logos-roots Number.{ 0 1 1 } } vision/logos-roots/0.1.1.md }
+  { { Vision logos-scope Number.{ 0 1 2 } } vision/logos-scope/0.1.2.md }
   { { Vision logos-signal Number.{ 0 1 0 } } vision/logos-signal/0.1.0.md }
   { { Vision logos-traits Number.{ 0 1 0 } } vision/logos-traits/0.1.0.md }
-  { { Vision logos-types Number.{ 0 1 0 } } vision/logos-types/0.1.0.md }
+  { { Vision logos-types Number.{ 0 1 1 } } vision/logos-types/0.1.1.md }
   { { Vision ethos-types Number.{ 1 1 1 } } vision/ethos-types/1.1.1.md }
   { { Vision faculty-design Number.{ 0 1 0 } } vision/faculty-design/0.1.0.md }
   { { Vision faculty-list Number.{ 0 1 4 } } vision/faculty-list/0.1.4.md }
@@ -84,7 +84,7 @@
   { { Vision long-model-roles Number.{ 0 1 0 } } vision/long-model-roles/0.1.0.md }
   { { Vision long-nexus Number.{ 0 1 1 } } vision/long-nexus/0.1.1.md }
   { { Vision long-sema Number.{ 0 1 0 } } vision/long-sema/0.1.0.md }
-  { { Vision loom Number.{ 0 1 4 } } vision/loom/0.1.4.md }
+  { { Vision loom Number.{ 0 1 5 } } vision/loom/0.1.5.md }
   { { Vision loom-system Number.{ 0 1 0 } } vision/loom-system/0.1.0.md }
   { { Vision mars Number.{ 0 1 0 } } vision/mars/0.1.0.md }
   { { Vision matrix Number.{ 0 1 2 } } vision/matrix/0.1.2.md }
@@ -97,7 +97,7 @@
   { { Vision module-file Number.{ 0 1 0 } } vision/module-file/0.1.0.md }
   { { Vision module-rationale Number.{ 0 1 0 } } vision/module-rationale/0.1.0.md }
   { { Vision nexus Number.{ 0 1 4 } } vision/nexus/0.1.4.md }
-  { { Vision nexus Number.{ 1 2 3 } } vision/nexus/1.2.3.md }
+  { { Vision nexus Number.{ 1 2 4 } } vision/nexus/1.2.4.md }
   { { Vision nexus-coding Number.{ 0 1 0 } } vision/nexus-coding/0.1.0.md }
   { { Vision nexus-translator Number.{ 0 3 2 } } vision/nexus-translator/0.3.2.md }
   { { Vision organic-runtime Number.{ 0 1 0 } } vision/organic-runtime/0.1.0.md }
