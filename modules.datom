@@ -156,7 +156,7 @@
   { { Vision datom-syntax Number.{ 1 1 0 } } vision/datom-syntax/1.1.0.md }
   { { Vision organism Number.{ 0 1 2 } } vision/organism/0.1.2.md }
   { { Vision claude-thread Number.{ 0 1 0 } } vision/claude-thread/0.1.0.md }
-  { { Vision criome Number.{ 0 1 0 } } vision/criome/0.1.0.md }
+  { { Vision criome Number.{ 0 2 0 } } vision/criome/0.2.0.md }
   { { Vision knowledge-patterns Number.{ 0 1 0 } } vision/knowledge-patterns/0.1.0.md }
   { { Vision single-minded-thread Number.{ 0 1 0 } } vision/single-minded-thread/0.1.0.md }
   { { Rationale single-minded-thread Number.{ 0 1 0 } } rationale/single-minded-thread/0.1.0.md }
