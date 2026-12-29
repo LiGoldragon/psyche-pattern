@@ -214,7 +214,7 @@
   { { Vision polyglot-translator Number.{ 0 1 0 } } vision/polyglot-translator/0.1.0.md }
   { { Intent master-time Number.{ 0 1 0 } } intent/master-time/0.1.0.md }
   { { Intent expression Number.{ 0 1 0 } } intent/expression/0.1.0.md }
-  { { Intent diagram Number.{ 0 1 0 } } intent/diagram/0.1.0.md }
+  { { Intent diagram Number.{ 0 2 0 } } intent/diagram/0.2.0.md }
   { { Vision criad Number.{ 0 1 1 } } vision/criad/0.1.1.md }
   { { Vision criad-horizon Number.{ 0 1 1 } } vision/criad-horizon/0.1.1.md }
   { { Vision criome-continuation Number.{ 0 1 1 } } vision/criome-continuation/0.1.1.md }
