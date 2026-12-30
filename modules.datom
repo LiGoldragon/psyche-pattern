@@ -226,4 +226,5 @@
   { { Vision no-final-fix Number.{ 0 1 0 } } vision/no-final-fix/0.1.0.md }
   { { Vision simple-criome Number.{ 0 1 0 } } vision/simple-criome/0.1.0.md }
   { { Vision complex-criome Number.{ 0 1 0 } } vision/complex-criome/0.1.0.md }
-  { { Vision waiting-message Number.{ 0 1 0 } } vision/waiting-message/0.1.0.md } ]
+  { { Vision waiting-message Number.{ 0 1 0 } } vision/waiting-message/0.1.0.md }
+  { { Vision window-layout Number.{ 0 3 1 } } vision/window-layout/0.3.1.md } ]
