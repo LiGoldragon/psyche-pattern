@@ -229,4 +229,5 @@
   { { Vision window-layout Number.{ 0 3 1 } } vision/window-layout/0.3.1.md }
   { { Vision protos-layer-overview Number.{ 0 1 0 } } vision/protos-layer-overview/0.1.0.md }
   { { Vision hardware-capability Number.{ 0 1 3 } } vision/hardware-capability/0.1.3.md }
-  { { Vision video-decoding Number.{ 0 1 0 } } vision/video-decoding/0.1.0.md } ]
+  { { Vision video-decoding Number.{ 0 1 0 } } vision/video-decoding/0.1.0.md }
+  { { Vision protos-envelopes Number.{ 0 1 0 } } vision/protos-envelopes/0.1.0.md } ]
