@@ -230,4 +230,6 @@
   { { Vision protos-layer-overview Number.{ 0 1 0 } } vision/protos-layer-overview/0.1.0.md }
   { { Vision hardware-capability Number.{ 0 1 3 } } vision/hardware-capability/0.1.3.md }
   { { Vision video-decoding Number.{ 0 1 0 } } vision/video-decoding/0.1.0.md }
-  { { Vision protos-envelopes Number.{ 0 1 0 } } vision/protos-envelopes/0.1.0.md } ]
+  { { Vision protos-envelopes Number.{ 0 1 0 } } vision/protos-envelopes/0.1.0.md }
+  { { Vision protos-primordials Number.{ 0 2 0 } } vision/protos-primordials/0.2.0.md }
+  { { Vision protos-layer Number.{ 0 1 12 } } vision/protos-layer/0.1.12.md } ]
