@@ -233,4 +233,5 @@
   { { Vision protos-layer Number.{ 0 1 12 } } vision/protos-layer/0.1.12.md }
   { { Vision datom-optional-fields Number.{ 0 1 0 } } vision/datom-optional-fields/0.1.0.md }
   { { Vision warm-screen Number.{ 0 1 7 } } vision/warm-screen/0.1.7.md }
-  { { Vision rich-visualization Number.{ 0 11 4 } } vision/rich-visualization/0.11.4.md } ]
+  { { Vision rich-visualization Number.{ 0 11 4 } } vision/rich-visualization/0.11.4.md }
+  { { Vision visualization-in-claude Number.{ 0 1 4 } } vision/visualization-in-claude/0.1.4.md } ]
