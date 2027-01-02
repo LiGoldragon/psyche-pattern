@@ -3,7 +3,7 @@
   { { Intent configuration Number.{ 0 1 0 } } intent/configuration/0.1.0.md }
   { { Intent ontology Number.{ 0 3 0 } } intent/ontology/0.3.0.md }
   { { Intent design-faculty-communication Number.{ 0 1 1 } } intent/design-faculty-communication/0.1.1.md }
-  { { Intent design-use Number.{ 0 2 1 } } intent/design-use/0.2.1.md }
+  { { Intent design-use Number.{ 0 3 7 } } intent/design-use/0.3.7.md }
   { { Intent assistance-use Number.{ 0 1 0 } } intent/assistance-use/0.1.0.md }
   { { Intent committer-use Number.{ 0 1 0 } } intent/committer-use/0.1.0.md }
   { { Intent gathering-use Number.{ 0 1 0 } } intent/gathering-use/0.1.0.md }
