@@ -233,4 +233,5 @@
   { { Vision datom-optional-fields Number.{ 0 1 0 } } vision/datom-optional-fields/0.1.0.md }
   { { Vision warm-screen Number.{ 0 1 7 } } vision/warm-screen/0.1.7.md }
   { { Intent rich-visualization Number.{ 0 15 0 } } intent/rich-visualization/0.15.0.md }
-  { { Vision visualization-in-claude Number.{ 0 1 4 } } vision/visualization-in-claude/0.1.4.md } ]
+  { { Vision visualization-in-claude Number.{ 0 1 4 } } vision/visualization-in-claude/0.1.4.md }
+  { { Intent master-words Number.{ 0 1 5 } } intent/master-words/0.1.5.md } ]
